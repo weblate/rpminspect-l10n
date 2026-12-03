@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: rpminspect\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-06-27 09:21-0400\n"
-"PO-Revision-Date: 2026-11-23 21:18+0000\n"
+"PO-Revision-Date: 2026-12-03 16:50+0000\n"
 "Last-Translator: Rihards Prieditis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <https://translate.fedoraproject.org/projects/"
 "rpminspect/main/lv/>\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n % 10 == 0 || n % 100 >= 11 && n % 100 <= "
 "19) ? 0 : ((n % 10 == 1 && n % 100 != 11) ? 1 : 2);\n"
-"X-Generator: Weblate 2026.11.2\n"
+"X-Generator: Weblate 2026.12\n"
 
 #: include/inspect.h:1341
 msgid ""
@@ -29,7 +29,7 @@ msgid ""
 msgstr ""
 "Pārbaudīt, vai RPM metadatu tagā License norādītā virkne apraksta atļautas "
 "programmatūras licences, kā noteikts licenču datubāzē. Pārbauda arī, vai "
-"tagā License nav kādu konfigurācijas failā definētu neprofesionālu vārdu."
+"tagā License nav kādu konfigurācijas datnē definētu neprofesionālu vārdu."
 
 #: include/inspect.h:1347
 msgid ""
@@ -60,8 +60,8 @@ msgid ""
 "build values of the previous RPM header values and report them."
 msgstr ""
 "Veikt dažas RPM galvenes pārbaudes. Pirmkārt, pārbaudīt, vai Vendor satur "
-"gaidīto, konfigurācijas failā definēto virkni. Otrkārt, pārbaudīt, vai "
-"būvēšanas resursdators ir gaidītajā, konfigurācijas failā definētajā "
+"gaidīto, konfigurācijas datnē definēto virkni. Otrkārt, pārbaudīt, vai "
+"būvēšanas resursdators ir gaidītajā, konfigurācijas datnē definētajā "
 "apakšdomēnā. Treškārt, pārbaudīt, vai virknē Summary nav neprofesionālu "
 "vārdu. Ceturtkārt, pārbaudīt, vai Description nav neprofesionālu vārdu. "
 "Visbeidzot, ja norādīta būve „pirms”, pārbaudīt iepriekšējo RPM galvenes "
@@ -80,7 +80,7 @@ msgstr ""
 
 #: include/inspect.h:1371
 msgid "Check that XML files included in the RPM payload are well-formed."
-msgstr "Pārbaudīt, vai RPM saturā iekļautie XML faili ir pareizi veidoti."
+msgstr "Pārbaudīt, vai RPM saturā iekļautās XML datnes ir pareizi veidotas."
 
 #: include/inspect.h:1377
 msgid ""
@@ -90,7 +90,7 @@ msgid ""
 "after build did not lose a PT_GNU_RELRO segment. When comparing builds and "
 "there is a list of forbidden library functions, make sure nothing uses them."
 msgstr ""
-"Veikt vairākas ELF failu pārbaudes. Pirmkārt, pārbaudīt, vai ELF objektos "
+"Veikt vairākas ELF datņu pārbaudes. Pirmkārt, pārbaudīt, vai ELF objektos "
 "nav izpildāma steka. Otrkārt, pārbaudīt, vai ELF objektos nav teksta "
 "relokāciju. Salīdzinot būves, pārbaudīt, vai ELF objekti būvē „pēc” nav "
 "zaudējuši segmentu PT_GNU_RELRO. Salīdzinot būves, ja ir aizliegto "
@@ -101,19 +101,20 @@ msgid ""
 "Perform syntax and file reference checks on *.desktop files. Syntax errors "
 "and invalid file references are reported as errors."
 msgstr ""
-"Veikt *.desktop failu sintakses un failu atsauču pārbaudes. Par sintakses "
-"kļūdām un nederīgām failu atsaucēm tiek ziņots kā par kļūdām."
+"Veikt *.desktop datņu sintakses un datņu atsauču pārbaudes. Par sintakses "
+"kļūdām un nederīgām datņu atsaucēm tiek ziņots kā par kļūdām."
 
 #: include/inspect.h:1389
 msgid ""
 "Check that the 'Release' tag in the RPM spec file includes the %{?dist} "
 "directive."
-msgstr "Pārbaudīt, vai RPM spec faila tags 'Release' ietver direktīvu %{?dist}."
+msgstr ""
+"Pārbaudīt, vai RPM spec datnes tags 'Release' ietver direktīvu %{?dist}."
 
 #: include/inspect.h:1395
 msgid "Ensure the spec file name conforms to the NAME.spec naming format."
 msgstr ""
-"Nodrošināt, ka spec faila nosaukums atbilst nosaukuma formātam NAME.spec."
+"Nodrošināt, ka spec datnes nosaukums atbilst nosaukuma formātam NAME.spec."
 
 #: include/inspect.h:1403
 msgid ""
@@ -130,10 +131,10 @@ msgid ""
 "exceeded.  The bytecode version is vendor specific to releases and defined "
 "in the configuration file."
 msgstr ""
-"Pārbaudīt klašu failos minimālo nepieciešamo Java baitkoda versiju, ziņot "
+"Pārbaudīt klašu datnēs minimālo nepieciešamo Java baitkoda versiju, ziņot "
 "par baitkoda versijas izmaiņām starp būvēm un ziņot, ja baitkoda versijas ir "
 "pārsniegtas.  Baitkoda versija ir ražotāja laidieniem specifiska un definēta "
-"konfigurācijas failā."
+"konfigurācijas datnē."
 
 #: include/inspect.h:1417
 msgid ""
@@ -146,14 +147,15 @@ msgid ""
 "C and C++ header files are preprocessed and compared using diff(1).  Any "
 "changes with diff output are included in the results."
 msgstr ""
-"Ziņot par mainītajiem failiem no būves „pirms” līdz būvei „pēc”.  Noteiktas "
-"failu izmaiņas izraisīs papildu brīdinājumus, ja problēma ir nopietnāka par "
+"Ziņot par mainītajām datnēm no būves „pirms” līdz būvei „pēc”.  Noteiktas "
+"datņu izmaiņas izraisīs papildu brīdinājumus, ja problēma ir nopietnāka par "
 "vienkāršu ziņošanu par izmaiņām (piem., iespējama ietekme uz drošību).  "
-"Visiem ar gzip, bzip2 vai xz saspiestajiem failiem tiks salīdzināts tikai to "
+"Visiem ar gzip, bzip2 vai xz saspiestajām datnēm tiks salīdzināts tikai to "
 "atspiestais saturs, kas ļauj izlaist izmaiņas izmantotajā saspiešanas "
-"līmenī.  Ziņojumu katalogu faili (.mo) tiek izpakoti un salīdzināti ar diff"
-"(1).  Publiskie C un C++ galvenes faili tiek priekšapstrādāti un salīdzināti "
-"ar diff(1).  Visas izmaiņas ar diff izvadi tiek iekļautas rezultātos."
+"līmenī.  Ziņojumu katalogu datnes (.mo) tiek izpakotas un salīdzinātas ar "
+"diff(1).  Publiskie C un C++ galvenes datnes tiek priekšapstrādātas un "
+"salīdzinātas ar diff(1).  Visas izmaiņas ar diff izvadi tiek iekļautas "
+"rezultātos."
 
 #: include/inspect.h:1423
 msgid ""
@@ -163,8 +165,8 @@ msgid ""
 "these findings at the INFO level while non-rebased packages report them at "
 "the VERIFY level or higher."
 msgstr ""
-"Ziņot par failiem, kuriem starp būvēm mainījušies instalēšanas ceļi vai kuri "
-"pārvietoti starp apakšpakotnēm.  Faili, kas pārvietoti ar drošības ceļa "
+"Ziņot par datnēm, kurām starp būvēm mainījušies instalēšanas ceļi vai kuri "
+"pārvietoti starp apakšpakotnēm.  Datnes, kas pārvietotas ar drošības ceļa "
 "priedēkli, rada īpašu ziņojumu gadījumam, ja nepieciešama drošības "
 "pārskatīšana.  Pārbāzētas pakotnes ziņo par šiem atradumiem līmenī INFO, bet "
 "nepārbāzētas pakotnes — līmenī VERIFY vai augstākā."
@@ -179,13 +181,13 @@ msgid ""
 "these findings at the INFO level while non-rebased packages report them at "
 "the VERIFY level or higher."
 msgstr ""
-"Ziņot par noņemtajiem failiem no būves „pirms” līdz būvei „pēc”.  "
+"Ziņot par noņemtajām datnēm no būves „pirms” līdz būvei „pēc”.  "
 "Koplietotajām bibliotēkām tiek sniegta papildu ziņojuma izvade, jo tās var "
-"būt negaidīti atkarību noņemšanas gadījumi.  Faili, kas noņemti ar drošības "
-"ceļa priedēkli, rada īpašu ziņojumu gadījumam, ja nepieciešama drošības "
-"pārskatīšana.  Šī pārbaude ignorē pirmkoda RPM un debuginfo failus.  "
-"Pārbāzētas pakotnes ziņo par šiem atradumiem līmenī INFO, bet nepārbāzētas "
-"pakotnes — līmenī VERIFY vai augstākā."
+"būt negaidīti atkarību noņemšanas gadījumi.  Datnes, kas noņemtas ar "
+"drošības ceļa priedēkli, rada īpašu ziņojumu gadījumam, ja nepieciešama "
+"drošības pārskatīšana.  Šī pārbaude ignorē pirmkoda RPM un debuginfo "
+"datnes.  Pārbāzētas pakotnes ziņo par šiem atradumiem līmenī INFO, bet "
+"nepārbāzētas pakotnes — līmenī VERIFY vai augstākā."
 
 #: include/inspect.h:1435
 msgid ""
@@ -197,11 +199,11 @@ msgid ""
 "Rebased packages report these findings at the INFO level while non-rebased "
 "packages report them at the VERIFY level or higher."
 msgstr ""
-"Ziņot par pievienotajiem failiem no būves „pirms” līdz būvei „pēc”.  "
-"Debuginfo faili tiek ignorēti, tāpat kā faili, kas atbilst konfigurācijas "
-"failā definētajiem šabloniem.  Drošības ceļiem pievienotie faili rada īpašu "
+"Ziņot par pievienotajām datnēm no būves „pirms” līdz būvei „pēc”.  Debuginfo "
+"datnes tiek ignorētas, tāpat kā datnes, kas atbilst konfigurācijas datnē "
+"definētajiem šabloniem.  Drošības ceļiem pievienotās datnes rada īpašu "
 "ziņojumu gadījumam, ja nepieciešama drošības pārskatīšana.  Jauni setuid un "
-"setgid faili izraisa drošības brīdinājumu, ja vien fails nav sarakstā "
+"setgid datnes izraisa drošības brīdinājumu, ja vien datne nav sarakstā "
 "fileinfo.  Pārbāzētas pakotnes ziņo par šiem atradumiem līmenī INFO, bet "
 "nepārbāzētas pakotnes — līmenī VERIFY vai augstākā."
 
@@ -212,7 +214,7 @@ msgid ""
 "on the rebaseable list, the change is reported as informational. Otherwise "
 "the change is reported as a rebase of the package and requires inspection."
 msgstr ""
-"Ziņot par RPM spec failā definēto Source arhīvu satura izmaiņām starp būvēm „"
+"Ziņot par RPM spec datnē definēto Source arhīvu satura izmaiņām starp būvēm „"
 "pirms” un „pēc”. Ja avota arhīvi mainās un pakotne ir pārbāzējamo sarakstā, "
 "par izmaiņu tiek ziņots kā par informatīvu. Citādi par izmaiņu tiek ziņots "
 "kā par pakotnes pārbāzēšanu, un tai nepieciešama pārbaude."
@@ -223,10 +225,9 @@ msgid ""
 "make sure executables are owned by the correct user and group. If a before "
 "and after build have been specified, also report ownership changes."
 msgstr ""
-"Ziņot par failiem un direktorijām, kuru īpašnieki ir negaidīti lietotāji un "
-"grupas. Pārbaudīt, vai izpildāmo failu īpašnieks ir pareizais lietotājs un "
-"grupa. Ja norādītas būves „pirms” un „pēc”, ziņot arī par īpašumtiesību "
-"izmaiņām."
+"Ziņot par datnēm un mapēm, kuru īpašnieki ir negaidīti lietotāji un grupas. "
+"Pārbaudīt, vai izpildāmo datņu īpašnieks ir pareizais lietotājs un grupa. Ja "
+"norādītas būves „pirms” un „pēc”, ziņot arī par īpašumtiesību izmaiņām."
 
 #: include/inspect.h:1453
 msgid ""
@@ -252,10 +253,10 @@ msgid ""
 "build.  If no annocheck tests are defined in the configuration file, this "
 "inspection is skipped."
 msgstr ""
-"Veikt konfigurācijas failā definētos annocheck testus visiem būves ELF "
-"failiem.  Ja norādīta viena būve, tiks veikta tikai analīze.  Ja norādītas "
+"Veikt konfigurācijas datnē definētos annocheck testus visām būves ELF "
+"datnēm.  Ja norādīta viena būve, tiks veikta tikai analīze.  Ja norādītas "
 "divas būves, tiks salīdzināti testu rezultāti starp būvēm „pirms” un „pēc”.  "
-"Ja konfigurācijas failā annocheck testi nav definēti, šī pārbaude tiek "
+"Ja konfigurācijas datnē annocheck testi nav definēti, šī pārbaude tiek "
 "izlaista."
 
 #: include/inspect.h:1465
@@ -263,7 +264,7 @@ msgid ""
 "Compare DT_NEEDED entries in dynamic ELF executables and shared libraries "
 "between the before and after build and report changes."
 msgstr ""
-"Salīdzināt DT_NEEDED ierakstus dinamiskajos ELF izpildāmajos failos un "
+"Salīdzināt DT_NEEDED ierakstus dinamiskajās ELF izpildāmajās datnēs un "
 "koplietotajās bibliotēkās starp būvēm „pirms” un „pēc” un ziņot par izmaiņām."
 
 #: include/inspect.h:1471
@@ -272,9 +273,10 @@ msgid ""
 "non-empty files became empty, report those as results needing verification.  "
 "Report file change percentages as info-only."
 msgstr ""
-"Ziņot par failu izmēra izmaiņām starp būvēm.  Ja tukši faili kļuvuši netukši "
-"vai netukši faili kļuvuši tukši, ziņot par tiem kā par rezultātiem, kam "
-"nepieciešama pārbaude.  Ziņot par failu izmaiņu procentiem tikai informatīvi."
+"Ziņot par datņu izmēra izmaiņām starp būvēm.  Ja tukšas datnes kļuvušas "
+"netukšas vai netukšas datnes kļuvušas tukšas, ziņot par tām kā par "
+"rezultātiem, kam nepieciešama pārbaude.  Ziņot par datņu izmaiņu procentiem "
+"tikai informatīvi."
 
 #: include/inspect.h:1477
 msgid ""
@@ -346,9 +348,9 @@ msgid ""
 "path migrations.  The main examples are /bin migrating to /usr/bin and /sbin "
 "migrating to /usr/sbin."
 msgstr ""
-"Ziņot par failiem, kas iepakoti direktorijās, kuras produkts vairs "
-"neizmanto.  Parasti tas nozīmē, ka pakotne nav atjaunināta, lai ņemtu vērā "
-"ceļu migrāciju.  Galvenie piemēri ir /bin migrācija uz /usr/bin un /sbin "
+"Ziņot par datnēm, kas iepakotas mapēs, kuras produkts vairs neizmanto.  "
+"Parasti tas nozīmē, ka pakotne nav atjaunināta, lai ņemtu vērā ceļu "
+"migrāciju.  Galvenie piemēri ir /bin migrācija uz /usr/bin un /sbin "
 "migrācija uz /usr/sbin."
 
 #: include/inspect.h:1525
@@ -359,8 +361,8 @@ msgid ""
 "ELF objects shipped in packages.  This inspection looks for LTO bytecode in "
 "ELF relocatable objects and reports if any is present."
 msgstr ""
-"Saistīšanas laika optimizācija (LTO) rada mazākus un ātrākus koplietotos ELF "
-"izpildāmos failus un bibliotēkas.  LTO baitkods nav stabils starp gcc "
+"Saistīšanas laika optimizācija (LTO) rada mazākas un ātrākas koplietotās ELF "
+"izpildāmās datnes un bibliotēkas.  LTO baitkods nav stabils starp gcc "
 "laidieniem.  Tāpēc LTO baitkodam nevajadzētu atrasties pakotnēs piegādātajos "
 ".a un .o ELF objektos.  Šī pārbaude meklē LTO baitkodu ELF relocējamos "
 "objektos un ziņo, ja tāds ir."
@@ -380,14 +382,14 @@ msgstr ""
 #, c-format
 msgid ""
 "Check %files sections in the spec file for any forbidden path references."
-msgstr "Pārbaudīt spec faila sadaļās %files, vai nav aizliegtu ceļu atsauču."
+msgstr "Pārbaudīt spec datnes sadaļās %files, vai nav aizliegtu ceļu atsauču."
 
 #: include/inspect.h:1543
 msgid ""
 "Compare MIME types of files between builds and report any changes for "
 "verification."
 msgstr ""
-"Salīdzināt failu MIME tipus starp būvēm un ziņot par jebkurām izmaiņām "
+"Salīdzināt datņu MIME tipus starp būvēm un ziņot par jebkurām izmaiņām "
 "pārbaudei."
 
 #: include/inspect.h:1549
@@ -401,7 +403,7 @@ msgid ""
 "that, turn off the abidiff inspection or add the package name to the "
 "rebaseable list."
 msgstr ""
-"Salīdzinot divas būves vai divas pakotnes, salīdzināt ELF failus ar projekta "
+"Salīdzinot divas būves vai divas pakotnes, salīdzināt ELF datnes ar projekta "
 "libabigail rīku abidiff(1).  Par atšķirībām tiek ziņots.  Ja pakotne ir "
 "pārbāzēta, nav pārbāzējamo sarakstā un pārbāzēšanas pārbaude ir iespējota, "
 "par ABI atšķirībām tiek ziņots kā par kļūmēm.  Pieņēmums ir tāds, ka "
@@ -418,8 +420,8 @@ msgid ""
 "rebase, an incompatible change reported by kmidiff is reported for "
 "verification."
 msgstr ""
-"kmidiff salīdzina divu Linux kodola koku bināros kodola moduļu interfeisus.  "
-"Binārais KMI ir interfeiss, ko Linux kodols atklāj saviem moduļiem.  Šeit "
+"kmidiff salīdzina divu Linux kodola koku bināros kodola moduļu saskarnes.  "
+"Binārais KMI ir saskarne, ko Linux kodols atklāj saviem moduļiem.  Šeit "
 "interesējošie koki ir Linux kodola pirmkoda koka būvēšanas rezultāts.  Ja "
 "salīdzinātās būves netiek uzskatītas par pārbāzēšanu, par kmidiff ziņotu "
 "nesaderīgu izmaiņu tiek ziņots pārbaudei."
@@ -432,8 +434,8 @@ msgid ""
 "is reported at the INFO level.  Content and location changes are reporting "
 "at the VERIFY level unless the comparison is between rebased packages."
 msgstr ""
-"Pārbaudīt un ziņot par atšķirībām konfigurācijas failos, kas spec failā "
-"atzīmēti ar %config.  Ja izmaiņas skar tikai atstarpes vai formatējumu, "
+"Pārbaudīt un ziņot par atšķirībām konfigurācijas datnēs, kas spec datnē "
+"atzīmētas ar %config.  Ja izmaiņas skar tikai atstarpes vai formatējumu, "
 "rezultāts tiek ziņots līmenī INFO.  Par satura un atrašanās vietas izmaiņām "
 "tiek ziņots līmenī VERIFY, ja vien salīdzinājums nav starp pārbāzētām "
 "pakotnēm."
@@ -444,8 +446,8 @@ msgid ""
 "Report changes in %doc marked files.  Files that have been added or removed "
 "as documentation files, for instance."
 msgstr ""
-"Ziņot par izmaiņām ar %doc atzīmētajos failos.  Piemēram, par failiem, kas "
-"pievienoti vai noņemti kā dokumentācijas faili."
+"Ziņot par izmaiņām ar %doc atzīmētajās datnēs.  Piemēram, par datnēm, kas "
+"pievienotas vai noņemtas kā dokumentācijas datnes."
 
 #: include/inspect.h:1573
 msgid ""
@@ -459,13 +461,13 @@ msgid ""
 "can also list patch names that rpminspect should ignore during the "
 "inspection."
 msgstr ""
-"Pārbauda visus spec failā definētos ielāpus un ziņo par izmaiņām starp "
+"Pārbauda visus spec datnē definētos ielāpus un ziņo par izmaiņām starp "
 "būvēm.  Funkcionālā pārbaude šeit ir nodrošināt, ka visiem preambulā "
-"definētajiem ielāpiem spec failā ir atbilstošs lietošanas makro.  Līmenī "
-"INFO rpminspect ziņo par failu skaita, rindu skaita un ielāpa izmēra "
+"definētajiem ielāpiem spec datnē ir atbilstošs lietošanas makro.  Līmenī "
+"INFO rpminspect ziņo par datņu skaita, rindu skaita un ielāpa izmēra "
 "izmaiņām.  Ja tiek sasniegti sliekšņi attiecībā uz ielāpa izmēra vai ielāpa "
-"skarto failu skaita izmaiņām, rpminspect ziņo par izmaiņu līmenī VERIFY, ja "
-"vien salīdzinājums nav pārbāzēšanai.  Konfigurācijas failā var arī uzskaitīt "
+"skarto datņu skaita izmaiņām, rpminspect ziņo par izmaiņu līmenī VERIFY, ja "
+"vien salīdzinājums nav pārbāzēšanai.  Konfigurācijas datnē var arī uzskaitīt "
 "ielāpu nosaukumus, kurus rpminspect pārbaudes laikā ignorēs."
 
 #: include/inspect.h:1579
@@ -474,9 +476,9 @@ msgid ""
 "found by libclamav will fail the inspection.  The ignore_path rules are not "
 "used in this inspection.  All files are scanned."
 msgstr ""
-"Veic vīrusu skenēšanu katram būves failam, izmantojot libclamav.  Jebkas, ko "
+"Veic vīrusu skenēšanu katrai būves datnei, izmantojot libclamav.  Jebkas, ko "
 "atrod libclamav, izraisīs pārbaudes kļūmi.  Kārtulas ignore_path šajā "
-"pārbaudē netiek izmantotas.  Tiek skenēti visi faili."
+"pārbaudē netiek izmantotas.  Tiek skenētas visas datnes."
 
 #: include/inspect.h:1585
 msgid ""
@@ -486,11 +488,11 @@ msgid ""
 "subdirectory map to the product release string.  The rules in each file "
 "define the politically sensitive allow and deny rules for that release."
 msgstr ""
-"Pārbaudīt, vai pakotnēs nav zināmu politiski jutīgu failu, un ziņot, vai tie "
-"ir atļauti vai aizliegti.  Kārtulas nāk no produkta pakotnes rpminspect-data "
-"apakšdirektorijas politics/.  Faili apakšdirektorijā politics/ atbilst "
-"produkta laidiena virknei.  Katra faila kārtulas definē šī laidiena "
-"politiski jutīgās atļaušanas un liegšanas kārtulas."
+"Pārbaudīt, vai pakotnēs nav zināmu politiski jutīgu datņu, un ziņot, vai tās "
+"ir atļautas vai aizliegti.  Kārtulas nāk no produkta pakotnes rpminspect-"
+"data apakšmapes politics/.  Datnes apakšmapē politics/ atbilst produkta "
+"laidiena virknei.  Katras datnes kārtulas definē šī laidiena politiski "
+"jutīgās atļaušanas un liegšanas kārtulas."
 
 #: include/inspect.h:1591
 msgid ""
@@ -499,8 +501,8 @@ msgid ""
 "catch built packages that make use of deprecated API functions if you wish "
 "built packages to conform to replacement APIs."
 msgstr ""
-"Pārbaudīt, vai ELF failos nav aizliegtu funkciju.  Aizliegtās funkcijas ir "
-"definētas izpildlaika konfigurācijas failos.  Parasti šo pārbaudi izmanto, "
+"Pārbaudīt, vai ELF datnēs nav aizliegtu funkciju.  Aizliegtās funkcijas ir "
+"definētas izpildlaika konfigurācijas datnēs.  Parasti šo pārbaudi izmanto, "
 "lai notvertu uzbūvētas pakotnes, kas izmanto novecojušas API funkcijas, ja "
 "vēlaties, lai uzbūvētās pakotnes atbilstu aizstājošajām API."
 
@@ -518,8 +520,8 @@ msgid ""
 "for any prohibited Unicode code points, as defined in the configuration "
 "file.  Any prohibited code points are reported as a possible security risk."
 msgstr ""
-"Skenēt izvilktos un ielāpotos pirmkoda failus, skriptus un RPM spec failus, "
-"vai tajos nav konfigurācijas failā definētu aizliegtu Unicode koda punktu.  "
+"Skenēt izvilktās un ielāpotās pirmkoda datnes, skriptus un RPM spec datnes, "
+"vai tajos nav konfigurācijas datnē definētu aizliegtu Unicode koda punktu.  "
 "Par visiem aizliegtajiem koda punktiem tiek ziņots kā par iespējamu drošības "
 "risku."
 
@@ -544,18 +546,18 @@ msgid ""
 "report where symbols unexpectedly appear or disappear and what corrective "
 "action is needed."
 msgstr ""
-"Pārbauda, vai RPM pakotņu failiem ir noņemti atkļūdošanas simboli un vai "
-"debuginfo pakotņu failiem ir atkļūdošanas simboli.  Salīdzinot būves, ziņo, "
+"Pārbauda, vai RPM pakotņu datnēm ir noņemti atkļūdošanas simboli un vai "
+"debuginfo pakotņu datnēm ir atkļūdošanas simboli.  Salīdzinot būves, ziņo, "
 "kur simboli negaidīti parādās vai pazūd un kāda labošanas darbība "
 "nepieciešama."
 
 #: include/inspect.h:1621
 msgid "Perform syntax check on udev rules files using udevadm verify."
-msgstr "Veikt udev kārtulu failu sintakses pārbaudi, izmantojot udevadm verify."
+msgstr "Veikt udev kārtulu datņu sintakses pārbaudi, izmantojot udevadm verify."
 
 #: include/results.h:31
 msgid "Change the string specified on the 'Vendor:' line in the spec file."
-msgstr "Mainiet spec faila rindā 'Vendor:' norādīto virkni."
+msgstr "Mainiet spec datnes rindā 'Vendor:' norādīto virkni."
 
 #: include/results.h:38
 msgid "Make sure the SRPM is built on a host within the expected subdomain."
@@ -567,7 +569,7 @@ msgid ""
 "Unprofessional language as defined in the configuration file was found in "
 "the text shown.  Remove or change the offending words and rebuild."
 msgstr ""
-"Parādītajā tekstā tika atrasta konfigurācijas failā definēta neprofesionāla "
+"Parādītajā tekstā tika atrasta konfigurācijas datnē definēta neprofesionāla "
 "valoda.  Noņemiet vai mainiet aizskarošos vārdus un būvējiet atkārtoti."
 
 #: include/results.h:60 include/results.h:75
@@ -596,7 +598,7 @@ msgid ""
 "specific rpminspect-data package on the system."
 msgstr ""
 "Pārliecinieties, ka rpminspect konfigurācijas iestatījums licensedb ir "
-"iestatīts uz derīgu licensedb failu.  Bieži iemesls ir arī tas, ka sistēmā "
+"iestatīts uz derīgu licensedb datni.  Bieži iemesls ir arī tas, ka sistēmā "
 "trūkst ražotājam specifiskas pakotnes rpminspect-data."
 
 #: include/results.h:104
@@ -609,15 +611,15 @@ msgid ""
 "options for this software."
 msgstr ""
 "Norādītā licences saīsne licenču datubāzē nav uzskaitīta kā apstiprināta.  "
-"Licenču datubāze ir norādīta rpminspect konfigurācijas failā.  Pārbaudiet šo "
-"failu un nosūtiet attiecīgajam augšteces projektam izvilkšanas pieprasījumu "
+"Licenču datubāze ir norādīta rpminspect konfigurācijas datnē.  Pārbaudiet šo "
+"datni un nosūtiet attiecīgajam augšteces projektam izvilkšanas pieprasījumu "
 "datubāzes atjaunināšanai.  Ja licence datubāzē ir uzskaitīta, bet atzīmēta "
 "kā neapstiprināta, jums, iespējams, jāsadarbojas ar juridisko komandu par "
 "šīs programmatūras iespējām."
 
 #: include/results.h:119 include/results.h:154
 msgid "Ensure all object files are compiled with -fPIC"
-msgstr "Nodrošiniet, ka visi objektu faili ir kompilēti ar -fPIC"
+msgstr "Nodrošiniet, ka visas objektu datnes ir kompilētas ar -fPIC"
 
 #: include/results.h:126
 msgid ""
@@ -632,8 +634,8 @@ msgid ""
 "The data in an ELF file appears to be corrupt; ensure that packaged ELF "
 "files are not being truncated or incorrectly modified"
 msgstr ""
-"ELF faila dati šķiet bojāti; nodrošiniet, ka iepakotie ELF faili netiek "
-"apcirsti vai nepareizi mainīti"
+"ELF datnes dati šķiet bojāti; nodrošiniet, ka iepakotās ELF datnes netiek "
+"apcirstas vai nepareizi mainītas"
 
 #: include/results.h:140
 msgid ""
@@ -645,7 +647,7 @@ msgstr ""
 
 #: include/results.h:147
 msgid "Ensure executables are linked with with '-z relro -z now'"
-msgstr "Nodrošiniet, ka izpildāmie faili ir saistīti ar '-z relro -z now'"
+msgstr "Nodrošiniet, ka izpildāmās datnes ir saistītas ar '-z relro -z now'"
 
 #: include/results.h:169
 msgid "Correct the errors in the man page as reported by the libmandoc parser."
@@ -657,8 +659,8 @@ msgid ""
 "in the directory beneath /usr/share/man that matches the section number of "
 "the page."
 msgstr ""
-"Izlabojiet man lapas instalēšanas ceļu. Man lapām jābūt instalētām "
-"direktorijā zem /usr/share/man, kas atbilst lapas sadaļas numuram."
+"Izlabojiet man lapas instalēšanas ceļu. Man lapām jābūt instalētām mapē zem /"
+"usr/share/man, kas atbilst lapas sadaļas numuram."
 
 #: include/results.h:191
 msgid "Correct the reported errors in the XML document"
@@ -677,16 +679,16 @@ msgid ""
 "The Release: tag in the spec file must include a '%{?dist}' string.  Please "
 "add this to the spec file per the distribution packaging guidelines."
 msgstr ""
-"Spec faila tagā Release: jābūt virknei '%{?dist}'.  Lūdzu, pievienojiet to "
-"spec failam saskaņā ar distribūcijas pakošanas vadlīnijām."
+"Spec datnes tagā Release: jābūt virknei '%{?dist}'.  Lūdzu, pievienojiet to "
+"spec datnei saskaņā ar distribūcijas pakošanas vadlīnijām."
 
 #: include/results.h:236
 msgid ""
 "The spec file name does not match the expected NAME.spec format.  Rename the "
 "spec file to conform to this policy."
 msgstr ""
-"Spec faila nosaukums neatbilst gaidītajam formātam NAME.spec.  Pārdēvējiet "
-"spec failu, lai tas atbilstu šai politikai."
+"Spec datnes nosaukums neatbilst gaidītajam formātam NAME.spec.  Pārdēvējiet "
+"spec datni, lai tā atbilstu šai politikai."
 
 #: include/results.h:253
 msgid ""
@@ -694,7 +696,7 @@ msgid ""
 "header tag.  Add this as a %define in the spec file and rebuild."
 msgstr ""
 "Šī pakotne ir moduļa daļa, bet tai trūkst galvenes taga %{modularitylabel}.  "
-"Pievienojiet to kā %define spec failā un būvējiet atkārtoti."
+"Pievienojiet to kā %define spec datnē un būvējiet atkārtoti."
 
 #: include/results.h:260
 msgid ""
@@ -715,7 +717,7 @@ msgid ""
 "met for the product release.  Ensure you are using the correct JDK for the "
 "build."
 msgstr ""
-"Vienā vai vairākos būves klašu failos nav izpildīta produkta laidienam "
+"Vienā vai vairākās būves klašu datnēs nav izpildīta produkta laidienam "
 "vajadzīgā Java baitkoda versija.  Pārliecinieties, ka būvei izmantojat "
 "pareizo JDK."
 
@@ -724,7 +726,7 @@ msgid ""
 "File changes were found.  In most cases these are expected, but it is a good "
 "idea to verify the changes found are deliberate."
 msgstr ""
-"Tika atrastas failu izmaiņas.  Vairumā gadījumu tās ir gaidītas, taču "
+"Tika atrastas datņu izmaiņas.  Vairumā gadījumu tās ir gaidītas, taču "
 "ieteicams pārbaudīt, vai atrastās izmaiņas ir apzinātas."
 
 #: include/results.h:307
@@ -732,8 +734,8 @@ msgid ""
 "Unexpected file moves were found.  Verify these changes are correct.  If "
 "they are not, adjust the build to prevent the file moves between builds."
 msgstr ""
-"Tika atrasta negaidīta failu pārvietošana.  Pārbaudiet, vai šīs izmaiņas ir "
-"pareizas.  Ja tās nav, pielāgojiet būvi, lai novērstu failu pārvietošanu "
+"Tika atrasta negaidīta datņu pārvietošana.  Pārbaudiet, vai šīs izmaiņas ir "
+"pareizas.  Ja tās nav, pielāgojiet būvi, lai novērstu datņu pārvietošanu "
 "starp būvēm."
 
 #: include/results.h:322
@@ -741,8 +743,8 @@ msgid ""
 "Unexpected file removals were found.  Verify these changes are correct.  If "
 "they are not, adjust the build to prevent the file removals between builds."
 msgstr ""
-"Tika atrasta negaidīta failu noņemšana.  Pārbaudiet, vai šīs izmaiņas ir "
-"pareizas.  Ja tās nav, pielāgojiet būvi, lai novērstu failu noņemšanu starp "
+"Tika atrasta negaidīta datņu noņemšana.  Pārbaudiet, vai šīs izmaiņas ir "
+"pareizas.  Ja tās nav, pielāgojiet būvi, lai novērstu datņu noņemšanu starp "
 "būvēm."
 
 #: include/results.h:337
@@ -755,12 +757,12 @@ msgid ""
 "You may also need to update the data package or local configuration file and "
 "change the forbidden_path_prefixes or forbidden_path_suffixes list."
 msgstr ""
-"Tika atrasta negaidīta failu pievienošana.  Pārbaudiet, vai šīs izmaiņas ir "
-"pareizas.  Ja tās nav, pielāgojiet būvi, lai novērstu failu pievienošanu "
+"Tika atrasta negaidīta datņu pievienošana.  Pārbaudiet, vai šīs izmaiņas ir "
+"pareizas.  Ja tās nav, pielāgojiet būvi, lai novērstu datņu pievienošanu "
 "starp būvēm.  Ja tās ir pareizas, atjauniniet %s un nosūtiet ielāpu "
-"rpminspect datu projektam, kuram pieder šis fails, lai rpminspect zinātu, ka "
-"šī izmaiņa ir gaidāma.  Iespējams, jāatjaunina arī datu pakotne vai lokālais "
-"konfigurācijas fails un jāmaina saraksts forbidden_path_prefixes vai "
+"rpminspect datu projektam, kuram pieder šī datne, lai rpminspect zinātu, ka "
+"šī izmaiņa ir gaidāma.  Iespējams, jāatjaunina arī datu pakotne vai lokālā "
+"konfigurācijas datne un jāmaina saraksts forbidden_path_prefixes vai "
 "forbidden_path_suffixes."
 
 #: include/results.h:352
@@ -774,7 +776,7 @@ msgstr ""
 "Negaidīti mainīts avota arhīva saturs. Pakotnes versija starp būvēm "
 "nemainījās, bet avota arhīva saturs mainījās. Tas var būt apzināti, taču ir "
 "jāpārbauda. Ja šī izmaiņa ir gaidīta, atjauniniet %s un nosūtiet ielāpu "
-"projektam, kuram pieder šis fails."
+"projektam, kuram pieder šī datne."
 
 #: include/results.h:367
 #, c-format
@@ -793,7 +795,7 @@ msgid ""
 "configuration, which is usually root. If this ownership is expected, update "
 "%s and send a patch to the project that owns it."
 msgstr ""
-"Bin ceļa failu īpašniekam jābūt rpminspect konfigurācijā iestatītajam "
+"Bin ceļa datņu īpašniekam jābūt rpminspect konfigurācijā iestatītajam "
 "bin_owner, kas parasti ir root. Ja šīs īpašumtiesības ir gaidītas, "
 "atjauniniet %s un nosūtiet ielāpu projektam, kuram tas pieder."
 
@@ -804,7 +806,7 @@ msgid ""
 "configuration, which is usually root. If this ownership is expect, update %s "
 "and send a patch to the project that owns it."
 msgstr ""
-"Bin ceļa failu grupai jābūt rpminspect konfigurācijā iestatītajai bin_group, "
+"Bin ceļa datņu grupai jābūt rpminspect konfigurācijā iestatītajai bin_group, "
 "kas parasti ir root. Ja šīs īpašumtiesības ir gaidītas, atjauniniet %s un "
 "nosūtiet ielāpu projektam, kuram tas pieder."
 
@@ -815,8 +817,8 @@ msgid ""
 "or remove the world execute bit on the file (chmod o-x). If this ownership "
 "is expected, update %s and send a patch to the project that owns it."
 msgstr ""
-"Vai nu mainiet faila grupu (chgrp) uz rpminspect konfigurācijā iestatīto "
-"bin_group, vai noņemiet failam izpildes bitu citiem (chmod o-x). Ja šīs "
+"Vai nu mainiet datnes grupu (chgrp) uz rpminspect konfigurācijā iestatīto "
+"bin_group, vai noņemiet datnei izpildes bitu citiem (chmod o-x). Ja šīs "
 "īpašumtiesības ir gaidītas, atjauniniet %s un nosūtiet ielāpu projektam, "
 "kuram tas pieder."
 
@@ -827,8 +829,8 @@ msgid ""
 "or remove the group write bit on the file (chmod g-w). If this ownership is "
 "expected, update %s and send a patch to the project that owns it."
 msgstr ""
-"Vai nu mainiet faila grupu (chgrp) uz rpminspect konfigurācijā iestatīto "
-"bin_group, vai noņemiet failam grupas rakstīšanas bitu (chmod g-w). Ja šīs "
+"Vai nu mainiet datnes grupu (chgrp) uz rpminspect konfigurācijā iestatīto "
+"bin_group, vai noņemiet datnei grupas rakstīšanas bitu (chmod g-w). Ja šīs "
 "īpašumtiesības ir gaidītas, atjauniniet %s un nosūtiet ielāpu projektam, "
 "kuram tas pieder."
 
@@ -853,12 +855,12 @@ msgid ""
 "remedy, add a fileinfo rule for this file to the vendor data package under "
 "the appropriate product release file."
 msgstr ""
-"rpminspect gaida šim failam fileinfo kārtulu no ražotāja datu pakotnes. "
-"Parasti tas nozīmē, ka failam ir nestandarta atļauju kopa (piem., setuid) — "
+"rpminspect gaida šai datnei fileinfo kārtulu no ražotāja datu pakotnes. "
+"Parasti tas nozīmē, ka datnei ir nestandarta atļauju kopa (piem., setuid) — "
 "situācija, kurā rpminspect pārbauda sarakstu fileinfo, lai nodrošinātu "
-"pakotnes atbilstību ražotāja kārtulām. Lai to novērstu, pievienojiet šim "
-"failam fileinfo kārtulu ražotāja datu pakotnē attiecīgā produkta laidiena "
-"failā."
+"pakotnes atbilstību ražotāja kārtulām. Lai to novērstu, pievienojiet šai "
+"datnei fileinfo kārtulu ražotāja datu pakotnē attiecīgā produkta laidiena "
+"datnē."
 
 #: include/results.h:424
 msgid "Consult the shell documentation for proper syntax."
@@ -869,8 +871,8 @@ msgid ""
 "The file referenced was not a known shell script in the before build but is "
 "now a shell script in the after build."
 msgstr ""
-"Norādītais fails būvē „pirms” nebija zināms čaulas skripts, bet būvē „pēc” "
-"ir čaulas skripts."
+"Norādītā datne būvē „pirms” nebija zināms čaulas skripts, bet būvē „pēc” ir "
+"čaulas skripts."
 
 #: include/results.h:438
 msgid ""
@@ -891,10 +893,10 @@ msgid ""
 "declarations). Symbols may also appear as unfortified if the compiler is "
 "unable to determine the size of a buffer, which is not necessarily an error."
 msgstr ""
-"Nodrošiniet, ka visi objektu faili ir kompilēti ar '-O2 -D_FORTIFY_SOURCE=2' "
-"un ka ir iekļautas visas atbilstošās galvenes (nav netiešu funkciju "
-"deklarāciju). Simboli var parādīties kā nenostiprināti arī tad, ja "
-"kompilators nevar noteikt bufera izmēru, kas ne vienmēr ir kļūda."
+"Nodrošiniet, ka visas objektu datnes ir kompilētas ar '-O2 -"
+"D_FORTIFY_SOURCE=2' un ka ir iekļautas visas atbilstošās galvenes (nav "
+"netiešu funkciju deklarāciju). Simboli var parādīties kā nenostiprināti arī "
+"tad, ja kompilators nevar noteikt bufera izmēru, kas ne vienmēr ir kļūda."
 
 #: include/results.h:475
 msgid ""
@@ -907,7 +909,7 @@ msgstr ""
 "DT_NEEDED simboli ir pievienoti vai noņemti.  Tas notiek, ja būvēšanas vidē "
 "ir citas vajadzīgo bibliotēku versijas.  Dažreiz tas ir apzināti, bet "
 "dažreiz ne.  Pārbaudiet, vai šīs izmaiņas ir gaidītas.  Ja nav, mainiet "
-"pakotnes spec failu, lai būve tiktu saistīta ar pareizajām koplietotajām "
+"pakotnes spec datni, lai būve tiktu saistīta ar pareizajām koplietotajām "
 "bibliotēkām."
 
 #: include/results.h:490
@@ -916,8 +918,8 @@ msgid ""
 "is, you can adjust the filesize inspection settings in the rpminspect.yaml "
 "file."
 msgstr ""
-"Fails ir ievērojami palielinājies.  Pārliecinieties, ka šī izmaiņa ir "
-"paredzēta.  Ja ir, varat pielāgot pārbaudes filesize iestatījumus failā "
+"Datne ir ievērojami palielinājusies.  Pārliecinieties, ka šī izmaiņa ir "
+"paredzēta.  Ja ir, varat pielāgot pārbaudes filesize iestatījumus datnē "
 "rpminspect.yaml."
 
 #: include/results.h:497
@@ -926,8 +928,8 @@ msgid ""
 "it is, you can adjust the filesize inspection settings in the rpminspect."
 "yaml file."
 msgstr ""
-"Fails ir ievērojami samazinājies.  Pārliecinieties, ka šī izmaiņa ir "
-"paredzēta.  Ja ir, varat pielāgot pārbaudes filesize iestatījumus failā "
+"Datne ir ievērojami samazinājusies.  Pārliecinieties, ka šī izmaiņa ir "
+"paredzēta.  Ja ir, varat pielāgot pārbaudes filesize iestatījumus datnē "
 "rpminspect.yaml."
 
 #: include/results.h:504
@@ -935,16 +937,16 @@ msgid ""
 "A previously empty file is no longer empty.  Make sure this change is "
 "intended and fix the package spec file if necessary."
 msgstr ""
-"Iepriekš tukšs fails vairs nav tukšs.  Pārliecinieties, ka šī izmaiņa ir "
-"paredzēta, un, ja nepieciešams, izlabojiet pakotnes spec failu."
+"Iepriekš tukša datne vairs nav tukša.  Pārliecinieties, ka šī izmaiņa ir "
+"paredzēta, un, ja nepieciešams, izlabojiet pakotnes spec datni."
 
 #: include/results.h:511
 msgid ""
 "A previously non-empty file is now empty.  Make sure this change is intended "
 "and fix the package space file if necessary."
 msgstr ""
-"Iepriekš netukšs fails tagad ir tukšs.  Pārliecinieties, ka šī izmaiņa ir "
-"paredzēta, un, ja nepieciešams, izlabojiet pakotnes spec failu."
+"Iepriekš netukša datne tagad ir tukša.  Pārliecinieties, ka šī izmaiņa ir "
+"paredzēta, un, ja nepieciešams, izlabojiet pakotnes spec datni."
 
 #: include/results.h:526
 #, c-format
@@ -955,11 +957,11 @@ msgid ""
 "may also be of help for this situation.  If necessary, update %s with the "
 "changes found here and send a patch to the project that owns the data file."
 msgstr ""
-"Norādītajam failam tika atrastas negaidītas spējas.  Skatiet capabilities(7) "
-"un vai nu pielāgojiet pakotnes failus, vai mainiet spēju sarakstu rpminspect "
+"Norādītajai datnei tika atrastas negaidītas spējas.  Skatiet capabilities(7) "
+"un vai nu pielāgojiet pakotnes datnes, vai mainiet spēju sarakstu rpminspect "
 "ražotāja datu pakotnē.  Šādā situācijā var palīdzēt arī drošības komanda.  "
 "Ja nepieciešams, atjauniniet %s ar šeit atrastajām izmaiņām un nosūtiet "
-"ielāpu projektam, kuram pieder datu fails."
+"ielāpu projektam, kuram pieder datu datne."
 
 #: include/results.h:541
 msgid ""
@@ -997,7 +999,7 @@ msgid ""
 "unexpected ExclusiveArch lines in the spec file."
 msgstr ""
 "Būvē „pirms” esošā arhitektūra tagad trūkst būvē „pēc”.  Tas var būt "
-"apzināti, taču pārbaudiet, vai spec failā nav negaidītu rindu ExclusiveArch."
+"apzināti, taču pārbaudiet, vai spec datnē nav negaidītu rindu ExclusiveArch."
 
 #: include/results.h:566
 msgid ""
@@ -1014,7 +1016,7 @@ msgid ""
 "defining the subpackage in the spec file"
 msgstr ""
 "Būvē „pirms” esošā apakšpakotne tagad trūkst būvē „pēc”.  Tas var būt "
-"apzināti, taču pārbaudiet, vai spec failā apakšpakotnes definēšanai "
+"apzināti, taču pārbaudiet, vai spec datnē apakšpakotnes definēšanai "
 "izmantojat pareizu sintaksi"
 
 #: include/results.h:577
@@ -1030,24 +1032,24 @@ msgstr ""
 msgid ""
 "Make sure the spec file in the after build contains a valid %changelog "
 "section."
-msgstr "Pārliecinieties, ka būves „pēc” spec failā ir derīga sadaļa %changelog."
+msgstr "Pārliecinieties, ka būves „pēc” spec datnē ir derīga sadaļa %changelog."
 
 #: include/results.h:597
 msgid ""
 "Files should not be installed in old directory names.  Modify the package to "
 "install the affected file to the preferred directory."
 msgstr ""
-"Failus nevajadzētu instalēt vecajos direktoriju nosaukumos.  Mainiet "
-"pakotni, lai skarto failu instalētu vēlamajā direktorijā."
+"Datnes nevajadzētu instalēt vecajos mapju nosaukumos.  Mainiet pakotni, lai "
+"skarto datni instalētu vēlamajā mapē."
 
 #: include/results.h:607
 msgid ""
 "ELF .o and .a files should not carry LTO (Link Time Optimization) bytecode.  "
 "Make sure you have stripped LTO bytecode from those files at install time."
 msgstr ""
-"ELF .o un .a failos nedrīkst būt LTO (saistīšanas laika optimizācijas) "
-"baitkoda.  Pārliecinieties, ka instalēšanas laikā LTO baitkods no šiem "
-"failiem ir noņemts."
+"ELF .o un .a datnēs nedrīkst būt LTO (saistīšanas laika optimizācijas) "
+"baitkoda.  Pārliecinieties, ka instalēšanas laikā LTO baitkods no šīm datnēm "
+"ir noņemts."
 
 #: include/results.h:617
 msgid ""
@@ -1060,7 +1062,7 @@ msgstr ""
 "apakšpakotnēm; karājošās simboliskās saites nav atļautas.  Ja salīdzināt "
 "būves un kāds objekts, kas nav simboliskā saite, pārvēršas par simbolisko "
 "saiti, pārliecinieties, ka tas ir apzināti.  PIEZĪME:  RPM ierobežojumu dēļ "
-"direktoriju nevar pārvērst par simbolisko saiti."
+"mapi nevar pārvērst par simbolisko saiti."
 
 #: include/results.h:618
 #, c-format
@@ -1077,10 +1079,10 @@ msgstr ""
 "apakšpakotnēm; karājošās simboliskās saites nav atļautas.  Ja salīdzināt "
 "būves un kāds objekts, kas nav simboliskā saite, pārvēršas par simbolisko "
 "saiti, pārliecinieties, ka tas ir apzināti.  PIEZĪME:  RPM ierobežojumu dēļ "
-"direktoriju nevar pārvērst par simbolisko saiti.  Ja tas noteikti jādara, "
-"pārliecinieties, ka iekļaujat direktorijas aizstāšanai skriptletu "
-"%pretrans.  Plašāku informāciju skatiet pakošanas vadlīniju sadaļā "
-"'Scriptlet to replace a directory'."
+"mapi nevar pārvērst par simbolisko saiti.  Ja tas noteikti jādara, "
+"pārliecinieties, ka iekļaujat mapes aizstāšanai skriptletu %pretrans.  "
+"Plašāku informāciju skatiet pakošanas vadlīniju sadaļā 'Scriptlet to replace "
+"a directory'."
 
 #: include/results.h:628
 #, c-format
@@ -1102,8 +1104,8 @@ msgid ""
 "included in the built package."
 msgstr ""
 "Daudzos gadījumos MIME tipa maiņa ir apzināta.  Pārbaudiet, vai izmaiņa ir "
-"paredzēta, un, ja nepieciešams, izlabojiet spec failu, lai uzbūvētajā "
-"pakotnē tiktu iekļauts pareizais fails."
+"paredzēta, un, ja nepieciešams, izlabojiet spec datni, lai uzbūvētajā "
+"pakotnē tiktu iekļauta pareizā datne."
 
 #: include/results.h:648
 msgid ""
@@ -1121,7 +1123,7 @@ msgid ""
 "problems for users.  See the libabigail documentation and the distribution "
 "KMI policy to determine if this detected change is allowed."
 msgstr ""
-"Kodola moduļu interfeiss, kas ieviests uzturēšanas atjauninājumos, var radīt "
+"Kodola moduļu saskarne, kas ieviesta uzturēšanas atjauninājumos, var radīt "
 "problēmas lietotājiem.  Lai noteiktu, vai šī konstatētā izmaiņa ir atļauta, "
 "skatiet libabigail dokumentāciju un distribūcijas KMI politiku."
 
@@ -1133,10 +1135,10 @@ msgid ""
 "configuration files, make sure the package can handle upgrading an existing "
 "package -or- honor the old file locations."
 msgstr ""
-"%config izmaiņas jāveic uzmanīgi.  Pārliecinieties, ka instalēts pareizais "
-"fails un pareizajā vietā.  Ja pakotne pārstrukturē konfigurācijas failus, "
+"%config izmaiņas jāveic uzmanīgi.  Pārliecinieties, ka instalēta pareizā "
+"datne un pareizajā vietā.  Ja pakotne pārstrukturē konfigurācijas datnes, "
 "pārliecinieties, ka pakotne spēj apstrādāt esošas pakotnes jaunināšanu -vai- "
-"ievēro vecās failu atrašanās vietas."
+"ievēro vecās datņu atrašanās vietas."
 
 #: include/results.h:678
 #, c-format
@@ -1145,9 +1147,9 @@ msgid ""
 "the package is not a rebase.  Sometimes upstream projects rename or move "
 "documentation files and the spec file needs to account for those changes."
 msgstr ""
-"%doc failos atrastas izmaiņas.  Ja pakotne nav pārbāzēta, pārbaudiet, vai "
+"%doc datnēs atrastas izmaiņas.  Ja pakotne nav pārbāzēta, pārbaudiet, vai "
 "šīs izmaiņas ir paredzētas.  Dažreiz augšteces projekti pārdēvē vai pārvieto "
-"dokumentācijas failus, un spec failā šīs izmaiņas jāņem vērā."
+"dokumentācijas datnes, un spec datnē šīs izmaiņas jāņem vērā."
 
 #: include/results.h:688
 msgid ""
@@ -1157,8 +1159,8 @@ msgid ""
 "the source package has any zero length or otherwise invalid patches and "
 "correct the problem."
 msgstr ""
-"Tika atrasts nederīgs ielāpa fails.  Parasti tas ir ielāpu kolekcijas "
-"ģenerēšanas rezultāts, salīdzinot divus kokus.  Ja faili pazūd, iegūtajā "
+"Tika atrasta nederīga ielāpa datne.  Parasti tas ir ielāpu kolekcijas "
+"ģenerēšanas rezultāts, salīdzinot divus kokus.  Ja datnes pazūd, iegūtajā "
 "kolekcijā var rasties nulles garuma ielāpi.  Pārbaudiet, vai pirmkoda "
 "pakotnē nav nulles garuma vai citādi nederīgu ielāpu, un novērsiet problēmu."
 
@@ -1175,11 +1177,11 @@ msgid ""
 "either a '%patch 47', '%patch -P 47', '%patch -P47', or '%patch47' macro."
 msgstr ""
 "Nosauktais ielāps ir definēts pirmkoda RPM galvenē (tas nozīmē, ka spec "
-"failā tam ir definīcija PatchN:), bet spec failā tas nekur netiek lietots.  "
-"Tam trūkst atbilstoša makro %patch, un spec failā nav makro %autosetup vai "
-"%autopatch.  To var labot, spec failā (parasti sadaļā %prep) pievienojot "
+"datnē tam ir definīcija PatchN:), bet spec datnē tas nekur netiek lietots.  "
+"Tam trūkst atbilstoša makro %patch, un spec datnē nav makro %autosetup vai "
+"%autopatch.  To var labot, spec datnē (parasti sadaļā %prep) pievienojot "
 "atbilstošo makro %patch.  Ar makro %patch norādītais numurs atbilst numuram, "
-"kas izmantots ielāpa definēšanai spec faila augšdaļā.  Tātad Patch47 tiek "
+"kas izmantots ielāpa definēšanai spec datnes augšdaļā.  Tātad Patch47 tiek "
 "lietots ar makro '%patch 47', '%patch -P 47', '%patch -P47' vai '%patch47'."
 
 #: include/results.h:692
@@ -1200,7 +1202,7 @@ msgid ""
 "The defined patch file is not something rpminspect can handle.  This is "
 "likely a bug and should be reported to the upstream rpminspect project."
 msgstr ""
-"Definētais ielāpa fails nav tāds, ko rpminspect spēj apstrādāt.  Visticamāk, "
+"Definētā ielāpa datne nav tāda, ko rpminspect spēj apstrādāt.  Visticamāk, "
 "tā ir kļūda, un par to jāziņo augšteces projektam rpminspect."
 
 #: include/results.h:704
@@ -1211,11 +1213,11 @@ msgid ""
 "sure the file in question is clean, please file a bug with rpminspect for "
 "further help."
 msgstr ""
-"ClamAV ir atradis vīrusu nosauktajā failā.  Tas var būt viltus pozitīvs "
-"rezultāts, taču jums attiecīgais fails jāpārbauda manuāli, lai "
-"pārliecinātos, ka tas ir tīrs.  Tā var būt problēma ar ClamAV datubāzi vai "
-"noteikšanu.  Ja ir pārliecība, ka attiecīgais fails ir tīrs, lūdzu, "
-"iesniedziet kļūdas ziņojumu rpminspect, lai saņemtu papildu palīdzību."
+"ClamAV ir atradis vīrusu nosauktajā datnē.  Tas var būt viltus pozitīvs "
+"rezultāts, taču jums attiecīgā datne jāpārbauda manuāli, lai pārliecinātos, "
+"ka tā ir tīra.  Tā var būt problēma ar ClamAV datubāzi vai noteikšanu.  Ja "
+"ir pārliecība, ka attiecīgā datne ir tīra, lūdzu, iesniedziet kļūdas "
+"ziņojumu rpminspect, lai saņemtu papildu palīdzību."
 
 #: include/results.h:714
 #, c-format
@@ -1225,9 +1227,9 @@ msgid ""
 "vendor data package for the product.  Modify the %s file and send a patch to "
 "the project that owns it."
 msgstr ""
-"Pakotnē tika atrasts fails ar iespējami politiski jutīgu saturu.  Ja šis "
-"fails ir atļauts, tas jāpievieno produkta rpminspect ražotāja datu "
-"pakotnei.  Mainiet failu %s un nosūtiet ielāpu projektam, kuram tas pieder."
+"Pakotnē tika atrasta datne ar iespējami politiski jutīgu saturu.  Ja šī "
+"datne ir atļauta, tā jāpievieno produkta rpminspect ražotāja datu pakotnei.  "
+"Mainiet datni %s un nosūtiet ielāpu projektam, kuram tas pieder."
 
 #: include/results.h:724
 msgid ""
@@ -1240,7 +1242,7 @@ msgid ""
 "order to allow for backwards compatibility.  Whenever possible the "
 "deprecated functions should not be used."
 msgstr ""
-"Pakotnes ELF failā tika atrasti aizliegti simboli.  rpminspect "
+"Pakotnes ELF datnē tika atrasti aizliegti simboli.  rpminspect "
 "konfigurācijas iestatījumi norāda, ka nosauktie simboli pakotnēs ir "
 "aizliegti.  Ja tas ir apzināti, iespējams, vēlēsieties atspējot pārbaudi "
 "badfuncs.  Ja tas nav apzināti, skatiet nosaukto simbolu man lapas, lai "
@@ -1260,9 +1262,9 @@ msgid ""
 msgstr ""
 "Šīs pakotnes ELF koplietotajos objektos tika atrastas īpašības DT_RPATH vai "
 "DT_RUNPATH.  DT_RPATH un DT_RUNPATH izmantošana nav ieteicama, izņemot "
-"noteiktas situācijas.  Pārbaudiet, vai spec faila posmā %build atspējojat "
+"noteiktas situācijas.  Pārbaudiet, vai spec datnes posmā %build atspējojat "
 "rpath.  Ja to nevar viegli izdarīt, varat mēģināt noņemt šīs īpašības no ELF "
-"failiem ar tādu programmu kā patchelf."
+"datnēm ar tādu programmu kā patchelf."
 
 #: include/results.h:736
 msgid ""
@@ -1282,9 +1284,9 @@ msgid ""
 "discuss the situation with the Product Security Team to determine the "
 "correct course of action."
 msgstr ""
-"rpminspect konfigurācijas failā ir aizliegto Unicode koda punktu saraksts.  "
+"rpminspect konfigurācijas datnē ir aizliegto Unicode koda punktu saraksts.  "
 "Viens no tiem tika atrasts izvilktajā un ielāpotajā pirmkoda kokā vai kādā "
-"no pirmkoda RPM teksta avota failiem.  Vai nu noņemiet šo koda punktu, vai "
+"no pirmkoda RPM teksta avota datnēm.  Vai nu noņemiet šo koda punktu, vai "
 "apspriediet situāciju ar produkta drošības komandu, lai noteiktu pareizo "
 "rīcību."
 
@@ -1297,10 +1299,10 @@ msgid ""
 "running.  A common cause is removal of the working directory while the "
 "program is executing."
 msgstr ""
-"Spec faila sadaļu %prep kāda iemesla dēļ nevarēja izpildīt.  Parasti tas ir "
+"Spec datnes sadaļu %prep kāda iemesla dēļ nevarēja izpildīt.  Parasti tas ir "
 "librpmbuild kļūmes rezultāts, kas parasti saistīta ar arhīvu izvilkšanas "
-"problēmām vai failu sistēmas izmaiņām, kamēr darbojas rpminspect.  Bieži "
-"iemesls ir darba direktorijas noņemšana programmas izpildes laikā."
+"problēmām vai datņu sistēmas izmaiņām, kamēr darbojas rpminspect.  Bieži "
+"iemesls ir darba mapes noņemšana programmas izpildes laikā."
 
 #: include/results.h:758
 msgid ""
@@ -1308,8 +1310,8 @@ msgid ""
 "Check the spec file for this dependency and ensure you have not misspelled a "
 "macro or used a macro name that does not exist."
 msgstr ""
-"Norādītajā atkarības kārtulā tika atrasti neizvērsti RPM spec faila makro.  "
-"Pārbaudiet šīs atkarības spec failu un pārliecinieties, ka makro nav "
+"Norādītajā atkarības kārtulā tika atrasti neizvērsti RPM spec datnes makro.  "
+"Pārbaudiet šīs atkarības spec datni un pārliecinieties, ka makro nav "
 "uzrakstīts kļūdaini un netiek izmantots neeksistējošs makro nosaukums."
 
 #: include/results.h:760
@@ -1319,9 +1321,9 @@ msgid ""
 "must carry an explicit 'Requires: SUBPACKAGE_NAME = %{version}-%{release}' "
 "in the spec file."
 msgstr ""
-"Pievienojiet nosauktās apakšpakotnes spec failam norādīto skaidro Requires.  "
+"Pievienojiet nosauktās apakšpakotnes spec datnei norādīto skaidro Requires.  "
 "Apakšpakotnēm, kas atkarīgas no citas apakšpakotnes koplietotajām "
-"bibliotēkām, spec failā jābūt skaidram 'Requires: SUBPACKAGE_NAME = %"
+"bibliotēkām, spec datnē jābūt skaidram 'Requires: SUBPACKAGE_NAME = %"
 "{version}-%{release}'."
 
 #: include/results.h:762
@@ -1331,9 +1333,9 @@ msgid ""
 "must carry an explicit 'Requires: SUBPACKAGE_NAME = %{epoch}:%{version}-"
 "%{release}' in the spec file."
 msgstr ""
-"Pievienojiet nosauktās apakšpakotnes spec failam norādīto skaidro Requires.  "
+"Pievienojiet nosauktās apakšpakotnes spec datnei norādīto skaidro Requires.  "
 "Apakšpakotnēm, kas atkarīgas no citas apakšpakotnes koplietotajām "
-"bibliotēkām, spec failā jābūt skaidram 'Requires: SUBPACKAGE_NAME = %{epoch}"
+"bibliotēkām, spec datnē jābūt skaidram 'Requires: SUBPACKAGE_NAME = %{epoch}"
 ":%{version}-%{release}'."
 
 #: include/results.h:764
@@ -1348,7 +1350,7 @@ msgstr ""
 "Pārbaudiet apakšpakotņu sadaļas %files un skaidros Provides paziņojumus.  "
 "Konkrētu koplietoto bibliotēku drīkst nodrošināt tikai viena apakšpakotne.  "
 "Koplietoto bibliotēku nosaukumi automātiski tiek pievienoti kā Provides, "
-"tāpēc tie nav jānorāda spec failā, taču jāpārliecinās, ka attiecīgo "
+"tāpēc tie nav jānorāda spec datnē, taču jāpārliecinās, ka attiecīgo "
 "koplietoto bibliotēku iepako tikai viena apakšpakotne."
 
 #: include/results.h:766
@@ -1432,12 +1434,12 @@ msgstr "*** nepareizi veidots ABI līmeņa ieraksts: %s"
 #: lib/builds.c:73
 #, c-format
 msgid "*** unable to create download directory %s"
-msgstr "*** nevar izveidot lejupielāžu direktoriju %s"
+msgstr "*** nevar izveidot lejupielāžu mapi %s"
 
 #: lib/builds.c:85
 #, c-format
 msgid "*** unknown working directory type: %d"
-msgstr "*** nezināms darba direktorijas tips: %d"
+msgstr "*** nezināms darba mapes tips: %d"
 
 #: lib/builds.c:173
 #, c-format
@@ -1447,7 +1449,7 @@ msgstr "*** nevar nolasīt %s, izlaiž"
 #: lib/builds.c:205
 #, c-format
 msgid "*** unknown directory member encountered: %s"
-msgstr "*** sastapts nezināms direktorijas elements: %s"
+msgstr "*** sastapts nezināms mapes elements: %s"
 
 #: lib/builds.c:234
 #, c-format
@@ -1457,12 +1459,12 @@ msgstr "Nav pietiekami daudz brīvas vietas, lai lejupielādētu pieprasīto: %s
 #: lib/builds.c:235 lib/peers.c:177
 #, c-format
 msgid "    Need %s in %s, have %s.\n"
-msgstr "    Vajag %s direktorijā %s, ir %s.\n"
+msgstr "    Vajag %s mapē %s, ir %s.\n"
 
 #: lib/builds.c:236 lib/peers.c:178
 #, c-format
 msgid "See the `-w' option for specifying an alternate working directory.\n"
-msgstr "Alternatīvas darba direktorijas norādīšanai skatiet opciju `-w'.\n"
+msgstr "Alternatīvas darba mapes norādīšanai skatiet opciju `-w'.\n"
 
 #: lib/builds.c:249
 #, c-format
@@ -1489,12 +1491,12 @@ msgstr "Lejupielādē RPM būvi"
 #: lib/builds.c:373 lib/inspect_modularity.c:47
 #, c-format
 msgid "*** ignoring malformed module metadata file: %s"
-msgstr "*** ignorē nepareizi veidotu moduļa metadatu failu: %s"
+msgstr "*** ignorē nepareizi veidotu moduļa metadatu datni: %s"
 
 #: lib/builds.c:383
 #, c-format
 msgid "*** malformed rpm filters in file: %s"
-msgstr "*** nepareizi veidoti rpm filtri failā: %s"
+msgstr "*** nepareizi veidoti rpm filtri datnē: %s"
 
 #: lib/builds.c:541 lib/builds.c:545
 msgid "task"
@@ -1507,7 +1509,7 @@ msgstr "RPM"
 #: lib/builds.c:791
 #, c-format
 msgid "*** `%s' already exists in %s"
-msgstr "*** „%s” jau eksistē direktorijā %s"
+msgstr "*** „%s” jau eksistē mapē %s"
 
 #: lib/builds.c:829
 #, c-format
@@ -1661,7 +1663,7 @@ msgstr "*** nepareizi veidota/nezināma pārbaužu sadaļa"
 #: lib/init.c:591
 #, c-format
 msgid "*** ignoring malformed %s configuration file: %s"
-msgstr "*** ignorē nepareizi veidotu %s konfigurācijas failu: %s"
+msgstr "*** ignorē nepareizi veidotu %s konfigurācijas datni: %s"
 
 #: lib/init.c:653
 #, c-format
@@ -1704,7 +1706,7 @@ msgstr "*** nepareizi veidota sadaļa rpmdeps->ignore; izlaiž"
 #: lib/init.c:968
 #, c-format
 msgid "*** Invalid filename in the fileinfo list: %s"
-msgstr "*** Nederīgs faila nosaukums sarakstā fileinfo: %s"
+msgstr "*** Nederīgs datnes nosaukums sarakstā fileinfo: %s"
 
 #: lib/init.c:969
 msgid "*** From this invalid line:"
@@ -1743,7 +1745,7 @@ msgstr "*** nepareizi veidota drošības rinda: %s"
 #: lib/init.c:1622
 #, c-format
 msgid "*** missing configuration file `%s'"
-msgstr "*** trūkst konfigurācijas faila „%s”"
+msgstr "*** trūkst konfigurācijas datnes „%s”"
 
 #: lib/init.c:1658
 #, c-format
@@ -1812,12 +1814,12 @@ msgid ""
 "Packages should not contain files or directories starting with `%s` on %s in "
 "%s: %s"
 msgstr ""
-"Pakotnēs nedrīkst būt faili vai direktorijas, kas sākas ar „%s”, arhitektūrā "
-"%s pakotnē %s: %s"
+"Pakotnēs nedrīkst būt datnes vai mapes, kas sākas ar „%s”, arhitektūrā %s "
+"pakotnē %s: %s"
 
 #: lib/inspect_addedfiles.c:150 lib/inspect_addedfiles.c:164
 msgid "invalid directory ${FILE} on ${ARCH}"
-msgstr "nederīga direktorija ${FILE} arhitektūrā ${ARCH}"
+msgstr "nederīga mape ${FILE} arhitektūrā ${ARCH}"
 
 #: lib/inspect_addedfiles.c:163
 #, c-format
@@ -1825,17 +1827,17 @@ msgid ""
 "Packages should not contain files or directories ending with `%s` on %s in "
 "%s: %s"
 msgstr ""
-"Pakotnēs nedrīkst būt faili vai direktorijas, kas beidzas ar „%s”, "
-"arhitektūrā %s pakotnē %s: %s"
+"Pakotnēs nedrīkst būt datnes vai mapes, kas beidzas ar „%s”, arhitektūrā %s "
+"pakotnē %s: %s"
 
 #: lib/inspect_addedfiles.c:177
 #, c-format
 msgid "Forbidden directory `%s` found on %s in %s: %s"
-msgstr "Atrasta aizliegta direktorija „%s” arhitektūrā %s pakotnē %s: %s"
+msgstr "Atrasta aizliegta mape „%s” arhitektūrā %s pakotnē %s: %s"
 
 #: lib/inspect_addedfiles.c:178
 msgid "forbidden directory ${FILE} on ${ARCH}"
-msgstr "aizliegta direktorija ${FILE} arhitektūrā ${ARCH}"
+msgstr "aizliegta mape ${FILE} arhitektūrā ${ARCH}"
 
 #: lib/inspect_addedfiles.c:209
 #, c-format
@@ -1843,12 +1845,12 @@ msgid ""
 "New security-related file `%s` added on %s in %s requires inspection by the "
 "Security Team"
 msgstr ""
-"Jaunam ar drošību saistītam failam „%s”, kas pievienots arhitektūrā %s "
+"Jaunai ar drošību saistītai datnei „%s”, kas pievienota arhitektūrā %s "
 "pakotnē %s, nepieciešama drošības komandas pārbaude"
 
 #: lib/inspect_addedfiles.c:211
 msgid "new security-related file ${FILE} on ${ARCH}"
-msgstr "jauns ar drošību saistīts fails ${FILE} arhitektūrā ${ARCH}"
+msgstr "jauna ar drošību saistīta datne ${FILE} arhitektūrā ${ARCH}"
 
 #: lib/inspect_addedfiles.c:231
 #, c-format
@@ -1857,7 +1859,7 @@ msgstr "„%s” pievienots arhitektūrā %s pakotnē %s"
 
 #: lib/inspect_addedfiles.c:232
 msgid "new file ${FILE} on ${ARCH}"
-msgstr "jauns fails ${FILE} arhitektūrā ${ARCH}"
+msgstr "jauna datne ${FILE} arhitektūrā ${ARCH}"
 
 #: lib/inspect_addedfiles.c:248
 msgid "the fileinfo list"
@@ -2031,7 +2033,7 @@ msgstr "aizliegtas funkcijas ${FILE} arhitektūrā ${ARCH}"
 #: lib/inspect_capabilities.c:82
 #, c-format
 msgid "File capabilities for %s changed from '%s' to '%s' in %s on %s\n"
-msgstr "Faila %s spējas mainītas no „%s” uz „%s” pakotnē %s arhitektūrā %s\n"
+msgstr "Datnes %s spējas mainītas no „%s” uz „%s” pakotnē %s arhitektūrā %s\n"
 
 #: lib/inspect_capabilities.c:86
 msgid "${FILE} capabilities on ${ARCH}"
@@ -2040,7 +2042,7 @@ msgstr "${FILE} spējas arhitektūrā ${ARCH}"
 #: lib/inspect_capabilities.c:98
 #, c-format
 msgid "File capabilities found for %s: '%s' in %s on %s\n"
-msgstr "Atrastas faila %s spējas: „%s” pakotnē %s arhitektūrā %s\n"
+msgstr "Atrastas datnes %s spējas: „%s” pakotnē %s arhitektūrā %s\n"
 
 #: lib/inspect_capabilities.c:134
 #, c-format
@@ -2048,7 +2050,7 @@ msgid ""
 "File capabilities list entry found for %s: '%s' in %s on %s, matches "
 "package\n"
 msgstr ""
-"Atrasts faila %s spēju saraksta ieraksts: „%s” pakotnē %s arhitektūrā %s, "
+"Atrasts datnes %s spēju saraksta ieraksts: „%s” pakotnē %s arhitektūrā %s, "
 "atbilst pakotnei\n"
 
 #: lib/inspect_capabilities.c:145
@@ -2056,7 +2058,7 @@ msgstr ""
 msgid ""
 "File capabilities list mismatch for %s: expected '%s', got '%s' in %s on %s\n"
 msgstr ""
-"Faila %s spēju saraksta neatbilstība: gaidīts „%s”, iegūts „%s” pakotnē %s "
+"Datnes %s spēju saraksta neatbilstība: gaidīts „%s”, iegūts „%s” pakotnē %s "
 "arhitektūrā %s\n"
 
 #: lib/inspect_capabilities.c:149 lib/inspect_capabilities.c:169
@@ -2070,14 +2072,14 @@ msgid ""
 "File capabilities for %s (%s) not found on the capabilities list in %s on "
 "%s\n"
 msgstr ""
-"Faila %s spējas (%s) nav atrastas spēju sarakstā pakotnē %s arhitektūrā %s\n"
+"Datnes %s spējas (%s) nav atrastas spēju sarakstā pakotnē %s arhitektūrā %s\n"
 
 #: lib/inspect_capabilities.c:184
 #, c-format
 msgid ""
 "File capabilities expected for %s in %s but not found on %s: expected '%s'\n"
 msgstr ""
-"Faila %s spējas pakotnē %s bija gaidītas, bet arhitektūrā %s nav atrastas: "
+"Datnes %s spējas pakotnē %s bija gaidītas, bet arhitektūrā %s nav atrastas: "
 "gaidīts „%s”\n"
 
 #: lib/inspect_changedfiles.c:31
@@ -2085,20 +2087,20 @@ msgid ""
 "  Changes to security policy related files require inspection by the "
 "Security Response Team."
 msgstr ""
-"  Ar drošības politiku saistīto failu izmaiņām nepieciešama drošības "
+"  Ar drošības politiku saistīto datņu izmaiņām nepieciešama drošības "
 "reaģēšanas komandas pārbaude."
 
 #: lib/inspect_changedfiles.c:319
 #, c-format
 msgid "Compressed %s file %s changed content in %s on %s."
-msgstr "Saspiestajam %s failam %s mainījies saturs pakotnē %s arhitektūrā %s."
+msgstr "Saspiestajai %s datnei %s mainījies saturs pakotnē %s arhitektūrā %s."
 
 #: lib/inspect_changedfiles.c:353 lib/inspect_changedfiles.c:367
 #, c-format
 msgid "Error running msgunfmt on %s in %s on %s; malformed mo file?"
 msgstr ""
-"Kļūda, izpildot msgunfmt %s pakotnē %s arhitektūrā %s; nepareizi veidots mo "
-"fails?"
+"Kļūda, izpildot msgunfmt %s pakotnē %s arhitektūrā %s; nepareizi veidota mo "
+"datne?"
 
 #: lib/inspect_changedfiles.c:357 lib/inspect_changedfiles.c:371
 msgid "msgunfmt on ${FILE}"
@@ -2120,13 +2122,13 @@ msgid ""
 "Public header file %s changed content in %s on %s.  A unified diff of the "
 "changes follows."
 msgstr ""
-"Publiskajam galvenes failam %s mainījies saturs pakotnē %s arhitektūrā %s.  "
+"Publiskajai galvenes datnei %s mainījies saturs pakotnē %s arhitektūrā %s.  "
 "Tālāk seko izmaiņu unificētais diff."
 
 #: lib/inspect_changedfiles.c:462
 #, c-format
 msgid "File %s changed content in %s on %s."
-msgstr "Failam %s mainījies saturs pakotnē %s arhitektūrā %s."
+msgstr "Datnei %s mainījies saturs pakotnē %s arhitektūrā %s."
 
 #: lib/inspect_changelog.c:235 lib/inspect_changelog.c:369
 #, c-format
@@ -2148,7 +2150,7 @@ msgid ""
 "%%config file %s went from actual file to symlink (pointing to %s) in %s on "
 "%s"
 msgstr ""
-"%%config fails %s no faktiska faila kļuva par simbolisko saiti (norāda uz "
+"%%config datne %s no faktiskas datnes kļuva par simbolisko saiti (norāda uz "
 "%s) pakotnē %s arhitektūrā %s"
 
 #: lib/inspect_config.c:123
@@ -2157,20 +2159,20 @@ msgid ""
 "%%config file %s was a symlink (pointing to %s), became an actual file in %s "
 "on %s"
 msgstr ""
-"%%config fails %s bija simboliskā saite (norādīja uz %s), kļuva par faktisku "
-"failu pakotnē %s arhitektūrā %s"
+"%%config datne %s bija simboliskā saite (norādīja uz %s), kļuva par faktisku "
+"datni pakotnē %s arhitektūrā %s"
 
 #: lib/inspect_config.c:132
 #, c-format
 msgid "Symlink value for %%config file %s changed in %s on %s."
 msgstr ""
-"%%config faila %s simboliskās saites vērtība mainījusies pakotnē %s "
+"%%config datnes %s simboliskās saites vērtība mainījusies pakotnē %s "
 "arhitektūrā %s."
 
 #: lib/inspect_config.c:153
 #, c-format
 msgid "%%config file content change for %s in %s on %s"
-msgstr "%%config faila satura izmaiņa failam %s pakotnē %s arhitektūrā %s"
+msgstr "%%config datnes satura izmaiņa datnei %s pakotnē %s arhitektūrā %s"
 
 #: lib/inspect_config.c:168
 #, c-format
@@ -2178,7 +2180,7 @@ msgid ""
 "%%config file change for %s in %s on %s (%smarked as %%config -> %smarked as "
 "%%config)\n"
 msgstr ""
-"%%config faila izmaiņa failam %s pakotnē %s arhitektūrā %s (%satzīmēts kā "
+"%%config datnes izmaiņa datnei %s pakotnē %s arhitektūrā %s (%satzīmēts kā "
 "%%config -> %satzīmēts kā %%config)\n"
 
 #: lib/inspect_config.c:169 lib/inspect_doc.c:114
@@ -2260,12 +2262,12 @@ msgid ""
 "Desktop file %s on %s references executable %s but %s is not executable by "
 "all"
 msgstr ""
-"Darbvirsmas fails %s arhitektūrā %s atsaucas uz izpildāmo failu %s, bet %s "
-"nav izpildāms visiem"
+"Darbvirsmas datne %s arhitektūrā %s atsaucas uz izpildāmo datni %s, bet %s "
+"nav izpildāma visiem"
 
 #: lib/inspect_desktop.c:279
 msgid "${FILE} references non-executable file on ${ARCH}"
-msgstr "${FILE} atsaucas uz neizpildāmu failu arhitektūrā ${ARCH}"
+msgstr "${FILE} atsaucas uz neizpildāmu datni arhitektūrā ${ARCH}"
 
 #: lib/inspect_desktop.c:300
 #, c-format
@@ -2274,8 +2276,8 @@ msgid ""
 "executable of that name, however it has a TryExec key so it may be ignored "
 "in case %s does not exist"
 msgstr ""
-"Darbvirsmas fails %s arhitektūrā %s atsaucas uz izpildāmo failu %s; nevienā "
-"apakšpakotnē nav šāda nosaukuma izpildāmā faila, tomēr tam ir atslēga "
+"Darbvirsmas datne %s arhitektūrā %s atsaucas uz izpildāmo datni %s; nevienā "
+"apakšpakotnē nav šādas nosaukuma izpildāmās datnes, tomēr tai ir atslēga "
 "TryExec, tāpēc to var ignorēt, ja %s neeksistē"
 
 #: lib/inspect_desktop.c:308
@@ -2284,18 +2286,18 @@ msgid ""
 "Desktop file %s on %s references executable %s but no subpackages contain an "
 "executable of that name"
 msgstr ""
-"Darbvirsmas fails %s arhitektūrā %s atsaucas uz izpildāmo failu %s, bet "
-"nevienā apakšpakotnē nav šāda nosaukuma izpildāmā faila"
+"Darbvirsmas datne %s arhitektūrā %s atsaucas uz izpildāmo datni %s, bet "
+"nevienā apakšpakotnē nav šādas nosaukuma izpildāmās datnes"
 
 #: lib/inspect_desktop.c:312
 msgid "${FILE} references missing executable on ${ARCH}"
-msgstr "${FILE} atsaucas uz trūkstošu izpildāmo failu arhitektūrā ${ARCH}"
+msgstr "${FILE} atsaucas uz trūkstošu izpildāmo datni arhitektūrā ${ARCH}"
 
 #: lib/inspect_desktop.c:354
 #, c-format
 msgid "Desktop file %s on %s references icon %s but %s is not readable by all"
 msgstr ""
-"Darbvirsmas fails %s arhitektūrā %s atsaucas uz ikonu %s, bet %s nav lasāms "
+"Darbvirsmas datne %s arhitektūrā %s atsaucas uz ikonu %s, bet %s nav lasāms "
 "visiem"
 
 #: lib/inspect_desktop.c:358
@@ -2306,7 +2308,7 @@ msgstr "${FILE} atsaucas uz nelasāmu ikonu arhitektūrā ${ARCH}"
 #, c-format
 msgid "Desktop file %s on %s references icon %s but no subpackages contain %s"
 msgstr ""
-"Darbvirsmas fails %s arhitektūrā %s atsaucas uz ikonu %s, bet nevienā "
+"Darbvirsmas datne %s arhitektūrā %s atsaucas uz ikonu %s, bet nevienā "
 "apakšpakotnē nav %s"
 
 #: lib/inspect_desktop.c:380
@@ -2323,7 +2325,7 @@ msgid ""
 "File %s is no longer a valid desktop entry file on %s; desktop-file-validate "
 "reports:"
 msgstr ""
-"Fails %s vairs nav derīgs darbvirsmas ieraksta fails arhitektūrā %s; desktop-"
+"Datne %s vairs nav derīga darbvirsmas ieraksta datne arhitektūrā %s; desktop-"
 "file-validate ziņo:"
 
 #: lib/inspect_desktop.c:457
@@ -2331,7 +2333,7 @@ msgstr ""
 msgid ""
 "New file %s is not a valid desktop file on %s; desktop-file-validate reports:"
 msgstr ""
-"Jaunais fails %s nav derīgs darbvirsmas fails arhitektūrā %s; desktop-file-"
+"Jaunā datne %s nav derīga darbvirsmas datne arhitektūrā %s; desktop-file-"
 "validate ziņo:"
 
 #: lib/inspect_desktop.c:459
@@ -2339,13 +2341,13 @@ msgstr ""
 msgid ""
 "File %s is not a valid desktop file on %s; desktop-file-validate reports:"
 msgstr ""
-"Fails %s nav derīgs darbvirsmas fails arhitektūrā %s; desktop-file-validate "
+"Datne %s nav derīga darbvirsmas datne arhitektūrā %s; desktop-file-validate "
 "ziņo:"
 
 #: lib/inspect_disttag.c:184
 #, c-format
 msgid "The %s file is missing the %s tag."
-msgstr "Failam %s trūkst taga %s."
+msgstr "Datnei %s trūkst taga %s."
 
 #: lib/inspect_disttag.c:186
 msgid "${FILE} missing Release tag"
@@ -2379,7 +2381,7 @@ msgstr "%doc ${FILE}"
 #: lib/inspect_doc.c:98
 #, c-format
 msgid "%%doc file content change for %s in %s on %s\n"
-msgstr "%%doc faila satura izmaiņa failam %s pakotnē %s arhitektūrā %s\n"
+msgstr "%%doc datnes satura izmaiņa datnei %s pakotnē %s arhitektūrā %s\n"
 
 #: lib/inspect_doc.c:113
 #, c-format
@@ -2387,22 +2389,22 @@ msgid ""
 "%%doc file change for %s in %s on %s (%smarked as %%doc -> %smarked as "
 "%%doc)\n"
 msgstr ""
-"%%doc faila izmaiņa failam %s pakotnē %s arhitektūrā %s (%satzīmēts kā "
+"%%doc datnes izmaiņa datnei %s pakotnē %s arhitektūrā %s (%satzīmēts kā "
 "%%doc -> %satzīmēts kā %%doc)\n"
 
 #: lib/inspect_dsodeps.c:94
 #, c-format
 msgid "%s was an ELF file and now is not on %s"
-msgstr "%s bija ELF fails, bet tagad vairs nav arhitektūrā %s"
+msgstr "%s bija ELF datne, bet tagad vairs nav arhitektūrā %s"
 
 #: lib/inspect_dsodeps.c:96 lib/inspect_dsodeps.c:108
 msgid "ELF file ${FILE} on ${ARCH}"
-msgstr "ELF fails ${FILE} arhitektūrā ${ARCH}"
+msgstr "ELF datne ${FILE} arhitektūrā ${ARCH}"
 
 #: lib/inspect_dsodeps.c:106
 #, c-format
 msgid "%s was a dynamic ELF file and now is not on %s"
-msgstr "%s bija dinamisks ELF fails, bet tagad vairs nav arhitektūrā %s"
+msgstr "%s bija dinamiska ELF datne, bet tagad vairs nav arhitektūrā %s"
 
 #: lib/inspect_dsodeps.c:146
 #, c-format
@@ -2442,13 +2444,13 @@ msgstr "GNU_STACK ${FILE} arhitektūrā ${ARCH}"
 #: lib/inspect_elf.c:496
 #, c-format
 msgid "File %s has invalid execstack flags (%s) on %s"
-msgstr "Failam %s ir nederīgi execstack karogi (%s) arhitektūrā %s"
+msgstr "Datnei %s ir nederīgi execstack karogi (%s) arhitektūrā %s"
 
 #: lib/inspect_elf.c:501
 #, c-format
 msgid "File %s has unrecognized GNU_STACK '%s' (expected RW or RWE) on %s"
 msgstr ""
-"Failam %s ir neatpazīts GNU_STACK „%s” (gaidīts RW vai RWE) arhitektūrā %s"
+"Datnei %s ir neatpazīts GNU_STACK „%s” (gaidīts RW vai RWE) arhitektūrā %s"
 
 #: lib/inspect_elf.c:510 lib/inspect_elf.c:540
 msgid "execstack in ${FILE} on ${ARCH}"
@@ -2553,7 +2555,7 @@ msgstr "${FILE} ir tukšs saturs"
 #: lib/inspect_files.c:111
 #, c-format
 msgid "Forbidden path reference (%s) on line %ld of %s"
-msgstr "Aizliegta ceļa atsauce (%1$s) faila %3$s rindā %2$ld"
+msgstr "Aizliegta ceļa atsauce (%1$s) datnes %3$s rindā %2$ld"
 
 #: lib/inspect_files.c:113
 #, c-format
@@ -2567,7 +2569,7 @@ msgstr "Pārbaude files ir tikai pirmkoda pakotnēm, izlaiž."
 #: lib/inspect_filesize.c:67
 #, c-format
 msgid "%s became a non-empty file on %s"
-msgstr "%s kļuva par netukšu failu arhitektūrā %s"
+msgstr "%s kļuva par netukšu datni arhitektūrā %s"
 
 #: lib/inspect_filesize.c:71
 msgid "non-empty ${FILE} on ${ARCH}"
@@ -2576,7 +2578,7 @@ msgstr "netukšs ${FILE} arhitektūrā ${ARCH}"
 #: lib/inspect_filesize.c:76
 #, c-format
 msgid "%s became an empty file on %s"
-msgstr "%s kļuva par tukšu failu arhitektūrā %s"
+msgstr "%s kļuva par tukšu datni arhitektūrā %s"
 
 #: lib/inspect_filesize.c:80
 msgid "empty ${FILE} on ${ARCH}"
@@ -2606,8 +2608,8 @@ msgid ""
 "File %s (%s), Java byte code version %d is incorrect (wrong endianness? "
 "corrupted file? space JDK?)"
 msgstr ""
-"Faila %s (%s) Java baitkoda versija %d ir nepareiza (nepareiza baitu secība? "
-"bojāts fails? kosmosa JDK?)"
+"Datnes %s (%s) Java baitkoda versija %d ir nepareiza (nepareiza baitu "
+"secība? bojāta datne? kosmosa JDK?)"
 
 #: lib/inspect_javabytecode.c:131
 msgid "incorrect Java byte code version in ${FILE}"
@@ -2619,7 +2621,7 @@ msgid ""
 "File %s (%s), Java byte code version %d greater than supported major version "
 "%d for product release %s"
 msgstr ""
-"Faila %s (%s) Java baitkoda versija %d ir lielāka par atbalstīto galveno "
+"Datnes %s (%s) Java baitkoda versija %d ir lielāka par atbalstīto galveno "
 "versiju %d produkta laidienam %s"
 
 #: lib/inspect_javabytecode.c:137
@@ -2658,7 +2660,7 @@ msgid ""
 "(KMI) differences."
 msgstr ""
 "Salīdzinot %s ar %s pakotnē %s arhitektūrā %s, atklājās kodola moduļu "
-"interfeisa (KMI) atšķirības."
+"saskarnes (KMI) atšķirības."
 
 #: lib/inspect_kmidiff.c:258
 msgid "KMI change in ${FILE} on ${ARCH}"
@@ -2671,7 +2673,7 @@ msgid ""
 "Interface (KMI) differences."
 msgstr ""
 "Salīdzinot %s ar %s pakotnē %s arhitektūrā %s, atklājās nesaderīgas kodola "
-"moduļu interfeisa (KMI) atšķirības."
+"moduļu saskarnes (KMI) atšķirības."
 
 #: lib/inspect_kmidiff.c:263
 msgid "KMI incompatible change in ${FILE} on ${ARCH}"
@@ -3071,7 +3073,7 @@ msgstr "%s, iespējams, pārvietots uz %s arhitektūrā %s\n"
 #: lib/inspect_ownership.c:77
 #, c-format
 msgid "File %s has forbidden owner `%s` on %s"
-msgstr "Failam %s ir aizliegts īpašnieks „%s” arhitektūrā %s"
+msgstr "Datnei %s ir aizliegts īpašnieks „%s” arhitektūrā %s"
 
 #: lib/inspect_ownership.c:82
 msgid "forbidden owner for ${FILE} on ${ARCH}"
@@ -3080,7 +3082,7 @@ msgstr "aizliegts īpašnieks ${FILE} arhitektūrā ${ARCH}"
 #: lib/inspect_ownership.c:92
 #, c-format
 msgid "File %s has forbidden group `%s` on %s"
-msgstr "Failam %s ir aizliegta grupa „%s” arhitektūrā %s"
+msgstr "Datnei %s ir aizliegta grupa „%s” arhitektūrā %s"
 
 #: lib/inspect_ownership.c:97
 msgid "forbidden group for ${FILE} on ${ARCH}"
@@ -3089,7 +3091,7 @@ msgstr "aizliegta grupa ${FILE} arhitektūrā ${ARCH}"
 #: lib/inspect_ownership.c:119
 #, c-format
 msgid "File %s has owner `%s` on %s, but should be `%s`"
-msgstr "Failam %s ir īpašnieks „%s” arhitektūrā %s, bet jābūt „%s”"
+msgstr "Datnei %s ir īpašnieks „%s” arhitektūrā %s, bet jābūt „%s”"
 
 #: lib/inspect_ownership.c:124
 msgid "invalid owner for ${FILE} on ${ARCH}"
@@ -3101,7 +3103,7 @@ msgid ""
 "File %s on %s has CAP_SETUID capability but group `%s` and is world "
 "executable"
 msgstr ""
-"Failam %s arhitektūrā %s ir spēja CAP_SETUID, bet grupa „%s”, un tas ir "
+"Datnei %s arhitektūrā %s ir spēja CAP_SETUID, bet grupa „%s”, un tas ir "
 "izpildāms visiem"
 
 #: lib/inspect_ownership.c:166
@@ -3113,7 +3115,7 @@ msgstr "CAP_SETUID un o+x ${FILE} arhitektūrā ${ARCH}"
 msgid ""
 "File %s on %s has CAP_SETUID capability but group `%s` and is group writable"
 msgstr ""
-"Failam %s arhitektūrā %s ir spēja CAP_SETUID, bet grupa „%s”, un grupa tajā "
+"Datnei %s arhitektūrā %s ir spēja CAP_SETUID, bet grupa „%s”, un grupa tajā "
 "var rakstīt"
 
 #: lib/inspect_ownership.c:183
@@ -3123,7 +3125,7 @@ msgstr "CAP_SETUID un g+w ${FILE} arhitektūrā ${ARCH}"
 #: lib/inspect_ownership.c:199
 #, c-format
 msgid "File %s has group `%s` on %s, but should be `%s`"
-msgstr "Failam %s ir grupa „%s” arhitektūrā %s, bet jābūt „%s”"
+msgstr "Datnei %s ir grupa „%s” arhitektūrā %s, bet jābūt „%s”"
 
 #: lib/inspect_ownership.c:204
 msgid "invalid group for ${FILE} on ${ARCH}"
@@ -3132,7 +3134,7 @@ msgstr "nederīga grupa ${FILE} arhitektūrā ${ARCH}"
 #: lib/inspect_ownership.c:268
 #, c-format
 msgid "File %s changed %s from `%s` to `%s` on %s"
-msgstr "Failam %s mainīts %s no „%s” uz „%s” arhitektūrā %s"
+msgstr "Datnei %s mainīts %s no „%s” uz „%s” arhitektūrā %s"
 
 #: lib/inspect_ownership.c:270
 msgid "${FILE} changed owner on ${ARCH}"
@@ -3169,7 +3171,7 @@ msgstr "nedefinēts Patch ${FILE}"
 #: lib/inspect_patches.c:423
 #, c-format
 msgid "Undefined Patch file %s."
-msgstr "Nedefinēts Patch fails %s."
+msgstr "Nedefinēta Patch datne %s."
 
 #: lib/inspect_patches.c:436 lib/inspect_patches.c:444
 #, c-format
@@ -3192,12 +3194,12 @@ msgstr "%s mainīts (%ld baiti -> %ld baiti)"
 
 #: lib/inspect_patches.c:510 lib/inspect_patches.c:535
 msgid "patch file ${FILE}"
-msgstr "ielāpa fails ${FILE}"
+msgstr "ielāpa datne ${FILE}"
 
 #: lib/inspect_patches.c:531
 #, c-format
 msgid "New patch file `%s` appeared"
-msgstr "Parādījies jauns ielāpa fails „%s”"
+msgstr "Parādījies jauna ielāpa datne „%s”"
 
 #: lib/inspect_patches.c:551
 msgid "patch changes ${FILE}"
@@ -3211,12 +3213,12 @@ msgstr "%s skar rindas: līdz %ld%.0s"
 #: lib/inspect_patches.c:557
 #, c-format
 msgid "%s touches %ld file%s"
-msgstr "%s skar failus: %ld%.0s"
+msgstr "%s skar datnes: %ld%.0s"
 
 #: lib/inspect_patches.c:559
 #, c-format
 msgid "%s touches %ld file%s and %s%ld line%s"
-msgstr "%s skar failus: %ld%.0s un rindas: %s%ld%.0s"
+msgstr "%s skar datnes: %ld%.0s un rindas: %s%ld%.0s"
 
 #: lib/inspect_patches.c:559
 msgid "as many as "
@@ -3229,7 +3231,7 @@ msgstr "Nav pieejamu pirmkoda pakotņu, pārbaude izlaista."
 #: lib/inspect_patches.c:725
 #, c-format
 msgid "Unhandled patch file `%s` defined in spec file"
-msgstr "Spec failā definēts neapstrādāts ielāpa fails „%s”"
+msgstr "Spec datnē definēta neapstrādāta ielāpa datne „%s”"
 
 #: lib/inspect_patches.c:822
 #, c-format
@@ -3239,22 +3241,22 @@ msgstr "*** neatpazīta %%patch rinda: %s"
 #: lib/inspect_patches.c:828
 #, c-format
 msgid "*** unable to read spec file line: %s"
-msgstr "*** nevar nolasīt spec faila rindu: %s"
+msgstr "*** nevar nolasīt spec datnes rindu: %s"
 
 #: lib/inspect_patches.c:881
 #, c-format
 msgid "Patch file `%s` removed"
-msgstr "Ielāpa fails „%s” noņemts"
+msgstr "Ielāpa datne „%s” noņemta"
 
 #: lib/inspect_pathmigration.c:81
 #, c-format
 msgid "File %s found should be in %s on %s"
-msgstr "Atrastajam failam %s jābūt direktorijā %s arhitektūrā %s"
+msgstr "Atrastajai datnei %s jābūt mapē %s arhitektūrā %s"
 
 #: lib/inspect_pathmigration.c:82
 #, c-format
 msgid "${FILE} should be in %s on ${ARCH}"
-msgstr "${FILE} jābūt direktorijā %s arhitektūrā ${ARCH}"
+msgstr "${FILE} jābūt mapē %s arhitektūrā ${ARCH}"
 
 #: lib/inspect_permissions.c:84
 msgid " changed setuid/setgid;"
@@ -3262,7 +3264,7 @@ msgstr " mainīts setuid/setgid;"
 
 #: lib/inspect_permissions.c:89
 msgid " became a directory;"
-msgstr " kļuva par direktoriju;"
+msgstr " kļuva par mapi;"
 
 #: lib/inspect_permissions.c:91
 msgid " became a character device;"
@@ -3274,7 +3276,7 @@ msgstr " kļuva par bloku ierīci;"
 
 #: lib/inspect_permissions.c:95
 msgid " became a regular file;"
-msgstr " kļuva par parastu failu;"
+msgstr " kļuva par parastu datni;"
 
 #: lib/inspect_permissions.c:97
 msgid " became a FIFO;"
@@ -3335,8 +3337,8 @@ msgid ""
 "Possible politically sensitive file (%s) found in %s on %s: rules allow this "
 "file."
 msgstr ""
-"Iespējami politiski jutīgs fails (%s) atrasts pakotnē %s arhitektūrā %s: "
-"kārtulas šo failu atļauj."
+"Iespējami politiski jutīga datne (%s) atrasta pakotnē %s arhitektūrā %s: "
+"kārtulas šo datni atļauj."
 
 #: lib/inspect_politics.c:134
 #, c-format
@@ -3344,8 +3346,8 @@ msgid ""
 "Possible politically sensitive file (%s) found in %s on %s: rules prohibit "
 "this file."
 msgstr ""
-"Iespējami politiski jutīgs fails (%s) atrasts pakotnē %s arhitektūrā %s: "
-"kārtulas šo failu aizliedz."
+"Iespējami politiski jutīga datne (%s) atrasta pakotnē %s arhitektūrā %s: "
+"kārtulas šo datni aizliedz."
 
 #: lib/inspect_politics.c:138
 msgid "${FILE} is politically sensitive"
@@ -3356,7 +3358,7 @@ msgid ""
 "; Removing security policy related files requires inspection by the Security "
 "Response Team."
 msgstr ""
-"; Ar drošības politiku saistīto failu noņemšanai nepieciešama drošības "
+"; Ar drošības politiku saistīto datņu noņemšanai nepieciešama drošības "
 "reaģēšanas komandas pārbaude."
 
 #: lib/inspect_removedfiles.c:85
@@ -3403,7 +3405,7 @@ msgid ""
 msgstr ""
 "Apakšpakotnei %s arhitektūrā %s ir „%s”, kas nāk no apakšpakotnes %s, bet "
 "tai nav skaidras pakotnes versijas prasības.  Lūdzu, pievienojiet spec "
-"failam 'Requires: %s = %s', lai nebūtu jātestē sadarbspēja starp dažādām "
+"datnei 'Requires: %s = %s', lai nebūtu jātestē sadarbspēja starp dažādām "
 "veco un jauno apakšpakotņu kombinācijām."
 
 #: lib/inspect_rpmdeps.c:387
@@ -3438,7 +3440,7 @@ msgstr "'${FILE}' vajag epoch %s arhitektūrā ${ARCH}"
 
 #: lib/inspect_rpmdeps.c:807
 msgid "spec file"
-msgstr "spec fails"
+msgstr "spec datne"
 
 #: lib/inspect_rpmdeps.c:887
 #, c-format
@@ -3560,7 +3562,7 @@ msgstr ""
 
 #: lib/inspect_specname.c:68
 msgid "unexpected spec filename"
-msgstr "negaidīts spec faila nosaukums"
+msgstr "negaidīts spec datnes nosaukums"
 
 #: lib/inspect_specname.c:71
 msgid "exactly match"
@@ -3577,7 +3579,7 @@ msgstr "beidzas ar"
 #: lib/inspect_specname.c:78
 #, c-format
 msgid "Spec filename does not %s the primary name %s; got '%s'"
-msgstr "Spec faila nosaukums ne%s — primārais nosaukums: %s; iegūts „%s”"
+msgstr "Spec datnes nosaukums ne%s — primārais nosaukums: %s; iegūts „%s”"
 
 #: lib/inspect_specname.c:109
 msgid "The specname inspection is only for source packages, skipping."
@@ -3602,8 +3604,8 @@ msgstr "Apakšpakotne „%s” ir parādījusies arhitektūrā „%s”"
 msgid ""
 "Directory %s became a symbolic link (to %s) in %s on %s; this is not allowed!"
 msgstr ""
-"Direktorija %s kļuva par simbolisko saiti (uz %s) pakotnē %s arhitektūrā %s; "
-"tas nav atļauts!"
+"Mape %s kļuva par simbolisko saiti (uz %s) pakotnē %s arhitektūrā %s; tas "
+"nav atļauts!"
 
 #: lib/inspect_symlinks.c:100
 #, c-format
@@ -3661,22 +3663,22 @@ msgstr "%s MIME tips pakotnē %s bija `%s/%s' un kļuva par `%s/%s'"
 #: lib/inspect_udevrules.c:104 lib/inspect_udevrules.c:116
 #, c-format
 msgid "%s is a valid udev rules file on %s"
-msgstr "%s ir derīgs udev kārtulu fails arhitektūrā %s"
+msgstr "%s ir derīga udev kārtulu datne arhitektūrā %s"
 
 #: lib/inspect_udevrules.c:106
 #, c-format
 msgid "%s is now a valid udev rules file on %s"
-msgstr "%s tagad ir derīgs udev kārtulu fails arhitektūrā %s"
+msgstr "%s tagad ir derīga udev kārtulu datne arhitektūrā %s"
 
 #: lib/inspect_udevrules.c:109
 #, c-format
 msgid "%s is no longer a valid udev rules file on %s"
-msgstr "%s vairs nav derīgs udev kārtulu fails arhitektūrā %s"
+msgstr "%s vairs nav derīga udev kārtulu datne arhitektūrā %s"
 
 #: lib/inspect_udevrules.c:112 lib/inspect_udevrules.c:118
 #, c-format
 msgid "%s is not a valid udev rules file on %s"
-msgstr "%s nav derīgs udev kārtulu fails arhitektūrā %s"
+msgstr "%s nav derīga udev kārtulu datne arhitektūrā %s"
 
 #: lib/inspect_unicode.c:465
 #, c-format
@@ -3693,8 +3695,8 @@ msgid ""
 "A forbidden code point, 0x%04X, was found in the %s source file on line %ld "
 "at column %ld.  This source file is used by %s."
 msgstr ""
-"Pirmkoda failā %2$s %3$ld. rindas %4$ld. kolonnā tika atrasts aizliegts koda "
-"punkts 0x%1$04X.  Šo pirmkoda failu izmanto %5$s."
+"Pirmkoda datnē %2$s %3$ld. rindas %4$ld. kolonnā tika atrasts aizliegts koda "
+"punkts 0x%1$04X.  Šo pirmkoda datni izmanto %5$s."
 
 #: lib/inspect_unicode.c:621
 #, c-format
@@ -3717,16 +3719,16 @@ msgstr "Pārbaude unicode ir tikai pirmkoda pakotnēm, izlaiž."
 #: lib/inspect_upstream.c:60
 #, c-format
 msgid "New upstream source file `%s` appeared"
-msgstr "Parādījies jauns augšteces pirmkoda fails „%s”"
+msgstr "Parādījies jauna augšteces pirmkoda datne „%s”"
 
 #: lib/inspect_upstream.c:62
 msgid "new source file ${FILE}"
-msgstr "jauns pirmkoda fails ${FILE}"
+msgstr "jauna pirmkoda datne ${FILE}"
 
 #: lib/inspect_upstream.c:91
 #, c-format
 msgid "Upstream source file `%s` changed content"
-msgstr "Augšteces pirmkoda failam „%s” mainījies saturs"
+msgstr "Augšteces pirmkoda datnei „%s” mainījies saturs"
 
 #: lib/inspect_upstream.c:93
 msgid "checksum of ${FILE}"
@@ -3735,11 +3737,11 @@ msgstr "${FILE} kontrolsumma"
 #: lib/inspect_upstream.c:195
 #, c-format
 msgid "Source file `%s` removed"
-msgstr "Pirmkoda fails „%s” noņemts"
+msgstr "Pirmkoda datne „%s” noņemta"
 
 #: lib/inspect_upstream.c:197
 msgid "source file ${FILE} removed"
-msgstr "pirmkoda fails ${FILE} noņemts"
+msgstr "pirmkoda datne ${FILE} noņemta"
 
 #: lib/inspect_virus.c:40
 msgid "*** cl_engine_new returned NULL, check clamav library"
@@ -3777,13 +3779,13 @@ msgstr "vīruss vai ļaunprogrammatūra ${FILE} arhitektūrā ${ARCH}"
 #, c-format
 msgid "%s is a well-formed XML file in %s on %s, but is not a valid XML file"
 msgstr ""
-"%s ir pareizi veidots XML fails pakotnē %s arhitektūrā %s, bet nav derīgs "
-"XML fails"
+"%s ir pareizi veidota XML datne pakotnē %s arhitektūrā %s, bet nav derīga "
+"XML datne"
 
 #: lib/inspect_xml.c:203
 #, c-format
 msgid "%s is not a well-formed XML file in %s on %s"
-msgstr "%s nav pareizi veidots XML fails pakotnē %s arhitektūrā %s"
+msgstr "%s nav pareizi veidota XML datne pakotnē %s arhitektūrā %s"
 
 #: lib/inspect_xml.c:207
 msgid "${FILE} is not well-formed XML on ${ARCH}"
@@ -3834,7 +3836,7 @@ msgstr "*** nevar ielādēt magic datubāzi: %s"
 #: lib/mkdirp.c:76 lib/mkdirp.c:89
 #, c-format
 msgid "*** unable to mkdir %s"
-msgstr "*** nevar izveidot direktoriju (mkdir) %s"
+msgstr "*** nevar izveidot mapi (mkdir) %s"
 
 #: lib/output.c:25
 msgid ""
@@ -3971,7 +3973,7 @@ msgstr "*** nevar aizvērt %s"
 #: lib/rmtree.c:74
 #, c-format
 msgid "*** %s is not a directory"
-msgstr "*** %s nav direktorija"
+msgstr "*** %s nav mape"
 
 #: lib/rpm.c:71
 #, c-format
@@ -3981,11 +3983,11 @@ msgstr "*** Fopen neizdevās %s: %s"
 #: lib/rpm.c:255
 #, c-format
 msgid "*** file index %d is out of bounds for %s"
-msgstr "*** faila indekss %d ir ārpus robežām %s"
+msgstr "*** datnes indekss %d ir ārpus robežām %s"
 
 #: lib/rpm.c:431
 msgid "*** error reading file from RPM payload"
-msgstr "*** kļūda, nolasot failu no RPM satura"
+msgstr "*** kļūda, nolasot datni no RPM satura"
 
 #: lib/runcmd.c:171
 #, c-format
@@ -4059,11 +4061,11 @@ msgstr "Drošība"
 
 #: lib/strfuncs.c:543
 msgid "regular file"
-msgstr "parasts fails"
+msgstr "parasta datne"
 
 #: lib/strfuncs.c:545
 msgid "directory"
-msgstr "direktorija"
+msgstr "mape"
 
 #: lib/strfuncs.c:547
 msgid "character device"
@@ -4103,7 +4105,7 @@ msgstr "Norādītais profils nav atrasts."
 
 #: lib/strfuncs.c:622
 msgid "Insufficient disk space in the working directory."
-msgstr "Darba direktorijā nepietiek vietas diskā."
+msgstr "Darba mapē nepietiek vietas diskā."
 
 #: src/rpminspect.c:48
 #, c-format
@@ -4127,7 +4129,7 @@ msgstr "Opcijas:\n"
 #: src/rpminspect.c:51
 #, c-format
 msgid "  -c FILE, --config=FILE      Configuration file to use\n"
-msgstr "  -c FAILS, --config=FAILS    Izmantojamais konfigurācijas fails\n"
+msgstr "  -c DATNE, --config=DATNE    Izmantojamā konfigurācijas datne\n"
 
 #: src/rpminspect.c:52
 #, c-format
@@ -4177,7 +4179,7 @@ msgstr "  -b TIPS, --build-type=TIPS  Iestatīt Koji būves tipu uz TIPS\n"
 #: src/rpminspect.c:61
 #, c-format
 msgid "  -o FILE, --output=FILE      Write results to FILE\n"
-msgstr "  -o FAILS, --output=FAILS    Rakstīt rezultātus FAILĀ\n"
+msgstr "  -o DATNE, --output=DATNE    Rakstīt rezultātus DATNĒ\n"
 
 #: src/rpminspect.c:62
 #, c-format
@@ -4223,7 +4225,7 @@ msgstr "  -l, --list                  Uzskaitīt pieejamos testus un formātus\n
 #: src/rpminspect.c:70
 #, c-format
 msgid "  -w PATH, --workdir=PATH     Temporary directory to use\n"
-msgstr "  -w CEĻŠ, --workdir=CEĻŠ     Izmantojamā pagaidu direktorija\n"
+msgstr "  -w CEĻŠ, --workdir=CEĻŠ     Izmantojamā pagaidu mape\n"
 
 #: src/rpminspect.c:71
 #, c-format
@@ -4245,7 +4247,7 @@ msgstr "                                (ietver -k)\n"
 #, c-format
 msgid ""
 "  -k, --keep                  Do not remove the comparison working files\n"
-msgstr "  -k, --keep                  Nenoņemt salīdzināšanas darba failus\n"
+msgstr "  -k, --keep                  Nenoņemt salīdzināšanas darba datnes\n"
 
 #: src/rpminspect.c:75
 #, c-format
@@ -4313,7 +4315,7 @@ msgstr "*** nevar noteikt produkta laidienu %s un %s"
 msgid ""
 "*** See the 'favor_release' setting in the rpminspect configuration file."
 msgstr ""
-"*** Skatiet rpminspect konfigurācijas faila iestatījumu 'favor_release'."
+"*** Skatiet rpminspect konfigurācijas datnes iestatījumu 'favor_release'."
 
 #: src/rpminspect.c:288
 msgid "*** the -T and -E options are mutually exclusive"
@@ -4348,12 +4350,12 @@ msgstr "*** nederīgs izvades formāts: „%s”."
 #: src/rpminspect.c:493
 #, c-format
 msgid "*** unable to expand working directory: `%s`"
-msgstr "*** nevar izvērst darba direktoriju: „%s”"
+msgstr "*** nevar izvērst darba mapi: „%s”"
 
 #: src/rpminspect.c:506
 #, c-format
 msgid "*** unable to use `%s' as working directory"
-msgstr "*** nevar izmantot „%s” kā darba direktoriju"
+msgstr "*** nevar izmantot „%s” kā darba mapi"
 
 #: src/rpminspect.c:536
 #, c-format
@@ -4391,12 +4393,12 @@ msgstr ""
 #: src/rpminspect.c:627 src/rpminspect.c:635 src/rpminspect.c:653
 #, c-format
 msgid "*** failed to read configuration file %s"
-msgstr "*** neizdevās nolasīt konfigurācijas failu %s"
+msgstr "*** neizdevās nolasīt konfigurācijas datni %s"
 
 #: src/rpminspect.c:658
 #, c-format
 msgid "*** Please specify a configuration file using '-c' or supply ./%s"
-msgstr "*** Lūdzu, norādiet konfigurācijas failu ar '-c' vai nodrošiniet ./%s"
+msgstr "*** Lūdzu, norādiet konfigurācijas datni ar '-c' vai nodrošiniet ./%s"
 
 #: src/rpminspect.c:736
 msgid "*** Invalid before and after build specification."
@@ -4414,7 +4416,7 @@ msgstr "*** norādīta neatbalstīta arhitektūra: „%s”"
 #: src/rpminspect.c:793
 #, c-format
 msgid "*** unable to create directory %s"
-msgstr "*** nevar izveidot direktoriju %s"
+msgstr "*** nevar izveidot mapi %s"
 
 #: src/rpminspect.c:851
 #, c-format
@@ -4443,7 +4445,7 @@ msgstr "Komandrindas argumenti, ar kuriem izsaukts %s."
 #: src/rpminspect.c:902
 #, c-format
 msgid "Local configuration file: %s"
-msgstr "Lokālais konfigurācijas fails: %s"
+msgstr "Lokālā konfigurācijas datne: %s"
 
 #: src/rpminspect.c:912
 msgid "Before Build"
@@ -4500,4 +4502,4 @@ msgid ""
 "Keeping working directory: %s\n"
 msgstr ""
 "\n"
-"Saglabā darba direktoriju: %s\n"
+"Saglabā darba mapi: %s\n"
