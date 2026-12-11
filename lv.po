@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: rpminspect\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-06-27 09:21-0400\n"
-"PO-Revision-Date: 2026-12-03 16:50+0000\n"
+"PO-Revision-Date: 2026-12-11 17:17+0000\n"
 "Last-Translator: Rihards Prieditis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <https://translate.fedoraproject.org/projects/"
 "rpminspect/main/lv/>\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n % 10 == 0 || n % 100 >= 11 && n % 100 <= "
 "19) ? 0 : ((n % 10 == 1 && n % 100 != 11) ? 1 : 2);\n"
-"X-Generator: Weblate 2026.12\n"
+"X-Generator: Weblate 2026.12.1\n"
 
 #: include/inspect.h:1341
 msgid ""
@@ -167,7 +167,7 @@ msgid ""
 msgstr ""
 "Ziņot par datnēm, kurām starp būvēm mainījušies instalēšanas ceļi vai kuri "
 "pārvietoti starp apakšpakotnēm.  Datnes, kas pārvietotas ar drošības ceļa "
-"priedēkli, rada īpašu ziņojumu gadījumam, ja nepieciešama drošības "
+"prefiksu, rada īpašu ziņojumu gadījumam, ja nepieciešama drošības "
 "pārskatīšana.  Pārbāzētas pakotnes ziņo par šiem atradumiem līmenī INFO, bet "
 "nepārbāzētas pakotnes — līmenī VERIFY vai augstākā."
 
@@ -184,7 +184,7 @@ msgstr ""
 "Ziņot par noņemtajām datnēm no būves „pirms” līdz būvei „pēc”.  "
 "Koplietotajām bibliotēkām tiek sniegta papildu ziņojuma izvade, jo tās var "
 "būt negaidīti atkarību noņemšanas gadījumi.  Datnes, kas noņemtas ar "
-"drošības ceļa priedēkli, rada īpašu ziņojumu gadījumam, ja nepieciešama "
+"drošības ceļa prefiksu, rada īpašu ziņojumu gadījumam, ja nepieciešama "
 "drošības pārskatīšana.  Šī pārbaude ignorē pirmkoda RPM un debuginfo "
 "datnes.  Pārbāzētas pakotnes ziņo par šiem atradumiem līmenī INFO, bet "
 "nepārbāzētas pakotnes — līmenī VERIFY vai augstākā."
@@ -3431,7 +3431,7 @@ msgstr "%s visas nodrošina '${FILE}' arhitektūrā ${ARCH}"
 #, c-format
 msgid "Missing epoch prefix on the version-release in '%s' for %s on %s"
 msgstr ""
-"Trūkst epoch priedēkļa versijai-laidienam „%s” pakotnei %s arhitektūrā %s"
+"Trūkst epoch prefiksa versijai-laidienam „%s” pakotnei %s arhitektūrā %s"
 
 #: lib/inspect_rpmdeps.c:541
 #, c-format
@@ -3494,7 +3494,7 @@ msgstr "Zaudēts „%s” apakšpakotnē %s arhitektūrā %s"
 #: lib/inspect_runpath.c:136
 #, c-format
 msgid "*** unable to compile $ORIGIN root prefix regular expression: %s"
-msgstr "*** nevar kompilēt $ORIGIN saknes priedēkļa regulāro izteiksmi: %s"
+msgstr "*** nevar kompilēt $ORIGIN saknes prefiksa regulāro izteiksmi: %s"
 
 #: lib/inspect_runpath.c:190
 #, c-format
