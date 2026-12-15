@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: rpminspect\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-06-27 09:21-0400\n"
-"PO-Revision-Date: 2026-12-11 17:17+0000\n"
+"PO-Revision-Date: 2026-12-15 09:50+0000\n"
 "Last-Translator: Rihards Prieditis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <https://translate.fedoraproject.org/projects/"
 "rpminspect/main/lv/>\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n % 10 == 0 || n % 100 >= 11 && n % 100 <= "
 "19) ? 0 : ((n % 10 == 1 && n % 100 != 11) ? 1 : 2);\n"
-"X-Generator: Weblate 2026.12.1\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 #: include/inspect.h:1341
 msgid ""
@@ -225,9 +225,10 @@ msgid ""
 "make sure executables are owned by the correct user and group. If a before "
 "and after build have been specified, also report ownership changes."
 msgstr ""
-"Ziņot par datnēm un mapēm, kuru īpašnieki ir negaidīti lietotāji un grupas. "
-"Pārbaudīt, vai izpildāmo datņu īpašnieks ir pareizais lietotājs un grupa. Ja "
-"norādītas būves „pirms” un „pēc”, ziņot arī par īpašumtiesību izmaiņām."
+"Ziņot par datnēm un direktorijām, kuru īpašnieki ir negaidīti lietotāji un "
+"grupas. Pārbaudīt, vai izpildāmo datņu īpašnieks ir pareizais lietotājs un "
+"grupa. Ja norādītas būves „pirms” un „pēc”, ziņot arī par īpašumtiesību "
+"izmaiņām."
 
 #: include/inspect.h:1453
 msgid ""
@@ -348,9 +349,9 @@ msgid ""
 "path migrations.  The main examples are /bin migrating to /usr/bin and /sbin "
 "migrating to /usr/sbin."
 msgstr ""
-"Ziņot par datnēm, kas iepakotas mapēs, kuras produkts vairs neizmanto.  "
-"Parasti tas nozīmē, ka pakotne nav atjaunināta, lai ņemtu vērā ceļu "
-"migrāciju.  Galvenie piemēri ir /bin migrācija uz /usr/bin un /sbin "
+"Ziņot par datnēm, kas iepakotas direktorijās, kuras produkts vairs "
+"neizmanto.  Parasti tas nozīmē, ka pakotne nav atjaunināta, lai ņemtu vērā "
+"ceļu migrāciju.  Galvenie piemēri ir /bin migrācija uz /usr/bin un /sbin "
 "migrācija uz /usr/sbin."
 
 #: include/inspect.h:1525
@@ -659,8 +660,8 @@ msgid ""
 "in the directory beneath /usr/share/man that matches the section number of "
 "the page."
 msgstr ""
-"Izlabojiet man lapas instalēšanas ceļu. Man lapām jābūt instalētām mapē zem /"
-"usr/share/man, kas atbilst lapas sadaļas numuram."
+"Izlabojiet man lapas instalēšanas ceļu. Man lapām jābūt instalētām "
+"direktorijā zem /usr/share/man, kas atbilst lapas sadaļas numuram."
 
 #: include/results.h:191
 msgid "Correct the reported errors in the XML document"
@@ -1039,8 +1040,8 @@ msgid ""
 "Files should not be installed in old directory names.  Modify the package to "
 "install the affected file to the preferred directory."
 msgstr ""
-"Datnes nevajadzētu instalēt vecajos mapju nosaukumos.  Mainiet pakotni, lai "
-"skarto datni instalētu vēlamajā mapē."
+"Datnes nevajadzētu instalēt vecajos direktoriju nosaukumos.  Mainiet "
+"pakotni, lai skarto datni instalētu vēlamajā direktorijā."
 
 #: include/results.h:607
 msgid ""
@@ -1062,7 +1063,7 @@ msgstr ""
 "apakšpakotnēm; karājošās simboliskās saites nav atļautas.  Ja salīdzināt "
 "būves un kāds objekts, kas nav simboliskā saite, pārvēršas par simbolisko "
 "saiti, pārliecinieties, ka tas ir apzināti.  PIEZĪME:  RPM ierobežojumu dēļ "
-"mapi nevar pārvērst par simbolisko saiti."
+"direktoriju nevar pārvērst par simbolisko saiti."
 
 #: include/results.h:618
 #, c-format
@@ -1079,10 +1080,10 @@ msgstr ""
 "apakšpakotnēm; karājošās simboliskās saites nav atļautas.  Ja salīdzināt "
 "būves un kāds objekts, kas nav simboliskā saite, pārvēršas par simbolisko "
 "saiti, pārliecinieties, ka tas ir apzināti.  PIEZĪME:  RPM ierobežojumu dēļ "
-"mapi nevar pārvērst par simbolisko saiti.  Ja tas noteikti jādara, "
-"pārliecinieties, ka iekļaujat mapes aizstāšanai skriptletu %pretrans.  "
-"Plašāku informāciju skatiet pakošanas vadlīniju sadaļā 'Scriptlet to replace "
-"a directory'."
+"direktoriju nevar pārvērst par simbolisko saiti.  Ja tas noteikti jādara, "
+"pārliecinieties, ka iekļaujat direktorijas aizstāšanai skriptletu "
+"%pretrans.  Plašāku informāciju skatiet pakošanas vadlīniju sadaļā "
+"'Scriptlet to replace a directory'."
 
 #: include/results.h:628
 #, c-format
@@ -1302,7 +1303,7 @@ msgstr ""
 "Spec datnes sadaļu %prep kāda iemesla dēļ nevarēja izpildīt.  Parasti tas ir "
 "librpmbuild kļūmes rezultāts, kas parasti saistīta ar arhīvu izvilkšanas "
 "problēmām vai datņu sistēmas izmaiņām, kamēr darbojas rpminspect.  Bieži "
-"iemesls ir darba mapes noņemšana programmas izpildes laikā."
+"iemesls ir darba direktorijas noņemšana programmas izpildes laikā."
 
 #: include/results.h:758
 msgid ""
@@ -1434,12 +1435,12 @@ msgstr "*** nepareizi veidots ABI līmeņa ieraksts: %s"
 #: lib/builds.c:73
 #, c-format
 msgid "*** unable to create download directory %s"
-msgstr "*** nevar izveidot lejupielāžu mapi %s"
+msgstr "*** nevar izveidot lejupielāžu direktoriju %s"
 
 #: lib/builds.c:85
 #, c-format
 msgid "*** unknown working directory type: %d"
-msgstr "*** nezināms darba mapes tips: %d"
+msgstr "*** nezināms darba direktorijas tips: %d"
 
 #: lib/builds.c:173
 #, c-format
@@ -1449,7 +1450,7 @@ msgstr "*** nevar nolasīt %s, izlaiž"
 #: lib/builds.c:205
 #, c-format
 msgid "*** unknown directory member encountered: %s"
-msgstr "*** sastapts nezināms mapes elements: %s"
+msgstr "*** sastapts nezināms direktorijas elements: %s"
 
 #: lib/builds.c:234
 #, c-format
@@ -1464,7 +1465,7 @@ msgstr "    Vajag %s mapē %s, ir %s.\n"
 #: lib/builds.c:236 lib/peers.c:178
 #, c-format
 msgid "See the `-w' option for specifying an alternate working directory.\n"
-msgstr "Alternatīvas darba mapes norādīšanai skatiet opciju `-w'.\n"
+msgstr "Alternatīvas darba direktorijas norādīšanai skatiet opciju `-w'.\n"
 
 #: lib/builds.c:249
 #, c-format
@@ -1814,12 +1815,12 @@ msgid ""
 "Packages should not contain files or directories starting with `%s` on %s in "
 "%s: %s"
 msgstr ""
-"Pakotnēs nedrīkst būt datnes vai mapes, kas sākas ar „%s”, arhitektūrā %s "
-"pakotnē %s: %s"
+"Pakotnēs nedrīkst būt datnes vai direktorijas, kas sākas ar „%s”, "
+"arhitektūrā %s pakotnē %s: %s"
 
 #: lib/inspect_addedfiles.c:150 lib/inspect_addedfiles.c:164
 msgid "invalid directory ${FILE} on ${ARCH}"
-msgstr "nederīga mape ${FILE} arhitektūrā ${ARCH}"
+msgstr "nederīga direktorija ${FILE} arhitektūrā ${ARCH}"
 
 #: lib/inspect_addedfiles.c:163
 #, c-format
@@ -1827,17 +1828,17 @@ msgid ""
 "Packages should not contain files or directories ending with `%s` on %s in "
 "%s: %s"
 msgstr ""
-"Pakotnēs nedrīkst būt datnes vai mapes, kas beidzas ar „%s”, arhitektūrā %s "
-"pakotnē %s: %s"
+"Pakotnēs nedrīkst būt datnes vai direktorijas, kas beidzas ar „%s”, "
+"arhitektūrā %s pakotnē %s: %s"
 
 #: lib/inspect_addedfiles.c:177
 #, c-format
 msgid "Forbidden directory `%s` found on %s in %s: %s"
-msgstr "Atrasta aizliegta mape „%s” arhitektūrā %s pakotnē %s: %s"
+msgstr "Atrasta aizliegta direktorija „%s” arhitektūrā %s pakotnē %s: %s"
 
 #: lib/inspect_addedfiles.c:178
 msgid "forbidden directory ${FILE} on ${ARCH}"
-msgstr "aizliegta mape ${FILE} arhitektūrā ${ARCH}"
+msgstr "aizliegta direktorija ${FILE} arhitektūrā ${ARCH}"
 
 #: lib/inspect_addedfiles.c:209
 #, c-format
@@ -3264,7 +3265,7 @@ msgstr " mainīts setuid/setgid;"
 
 #: lib/inspect_permissions.c:89
 msgid " became a directory;"
-msgstr " kļuva par mapi;"
+msgstr " kļuva par direktoriju;"
 
 #: lib/inspect_permissions.c:91
 msgid " became a character device;"
@@ -3604,8 +3605,8 @@ msgstr "Apakšpakotne „%s” ir parādījusies arhitektūrā „%s”"
 msgid ""
 "Directory %s became a symbolic link (to %s) in %s on %s; this is not allowed!"
 msgstr ""
-"Mape %s kļuva par simbolisko saiti (uz %s) pakotnē %s arhitektūrā %s; tas "
-"nav atļauts!"
+"Direktorija %s kļuva par simbolisko saiti (uz %s) pakotnē %s arhitektūrā %s; "
+"tas nav atļauts!"
 
 #: lib/inspect_symlinks.c:100
 #, c-format
@@ -3850,7 +3851,7 @@ msgid ""
 "applications and other frontend tools."
 msgstr ""
 "Rezultāti, sakārtoti JSON datu struktūrā, kas piemērota lasīšanai tīmekļa "
-"lietotnēm un citiem priekšgala rīkiem."
+"lietotnēm un citiem priekšsistēmas rīkiem."
 
 #: lib/output.c:29
 msgid ""
@@ -3973,7 +3974,7 @@ msgstr "*** nevar aizvērt %s"
 #: lib/rmtree.c:74
 #, c-format
 msgid "*** %s is not a directory"
-msgstr "*** %s nav mape"
+msgstr "*** %s nav direktorija"
 
 #: lib/rpm.c:71
 #, c-format
@@ -4065,7 +4066,7 @@ msgstr "parasta datne"
 
 #: lib/strfuncs.c:545
 msgid "directory"
-msgstr "mape"
+msgstr "direktorija"
 
 #: lib/strfuncs.c:547
 msgid "character device"
@@ -4105,7 +4106,7 @@ msgstr "Norādītais profils nav atrasts."
 
 #: lib/strfuncs.c:622
 msgid "Insufficient disk space in the working directory."
-msgstr "Darba mapē nepietiek vietas diskā."
+msgstr "Darba direktorijā nepietiek vietas diskā."
 
 #: src/rpminspect.c:48
 #, c-format
@@ -4225,7 +4226,7 @@ msgstr "  -l, --list                  Uzskaitīt pieejamos testus un formātus\n
 #: src/rpminspect.c:70
 #, c-format
 msgid "  -w PATH, --workdir=PATH     Temporary directory to use\n"
-msgstr "  -w CEĻŠ, --workdir=CEĻŠ     Izmantojamā pagaidu mape\n"
+msgstr "  -w CEĻŠ, --workdir=CEĻŠ     Izmantojamā pagaidu direktorija\n"
 
 #: src/rpminspect.c:71
 #, c-format
@@ -4350,12 +4351,12 @@ msgstr "*** nederīgs izvades formāts: „%s”."
 #: src/rpminspect.c:493
 #, c-format
 msgid "*** unable to expand working directory: `%s`"
-msgstr "*** nevar izvērst darba mapi: „%s”"
+msgstr "*** nevar izvērst darba direktoriju: „%s”"
 
 #: src/rpminspect.c:506
 #, c-format
 msgid "*** unable to use `%s' as working directory"
-msgstr "*** nevar izmantot „%s” kā darba mapi"
+msgstr "*** nevar izmantot „%s” kā darba direktoriju"
 
 #: src/rpminspect.c:536
 #, c-format
@@ -4416,7 +4417,7 @@ msgstr "*** norādīta neatbalstīta arhitektūra: „%s”"
 #: src/rpminspect.c:793
 #, c-format
 msgid "*** unable to create directory %s"
-msgstr "*** nevar izveidot mapi %s"
+msgstr "*** nevar izveidot direktoriju %s"
 
 #: src/rpminspect.c:851
 #, c-format
@@ -4502,4 +4503,4 @@ msgid ""
 "Keeping working directory: %s\n"
 msgstr ""
 "\n"
-"Saglabā darba mapi: %s\n"
+"Saglabā darba direktoriju: %s\n"
